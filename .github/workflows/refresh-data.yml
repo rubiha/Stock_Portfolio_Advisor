@@ -1,0 +1,40 @@
+name: Refresh stock data
+
+on:
+  schedule:
+    - cron: "30 22 * * 1-5"   # Monday-Friday 22:30 UTC, after the US market closes
+  workflow_dispatch:           # "Run workflow" button for a manual refresh
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - run: pip install pandas numpy requests pyarrow yfinance lxml
+
+      - run: python refresh_data.py
+
+      - name: Commit the new data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/prices.parquet data/stocks.csv data/meta.json
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Refresh stock data"
+            git push
+          fi
