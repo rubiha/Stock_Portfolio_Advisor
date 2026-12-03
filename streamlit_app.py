@@ -344,4 +344,7 @@ st.divider()
 st.markdown(DISCLAIMER + "\n\nPrices from Yahoo Finance; US stock list and company values from the NASDAQ "
             "stock screener. Data can be late or wrong; check prices with your broker.")
 if donate_links:
-    st.markdown(f"**Support this project:** {donate_links}")
+    st.markdown("**Find this useful? Support this free tool:**")
+    cols = st.columns(4)
+    for col, (label, url) in zip(cols, [(lb, u) for lb, u in DONATE if u]):
+        col.link_button(label, url, width="stretch")
