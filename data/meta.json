@@ -1,0 +1,12 @@
+{
+ "refreshed": "2026-12-03T16:02+00:00",
+ "last_date": "2026-12-03",
+ "first_date": "2021-12-03",
+ "stocks": 981,
+ "benchmarks": [
+  "SPY",
+  "QQQ",
+  "^TA125.TA"
+ ],
+ "min_cap_usd": 10000000000.0
+}
