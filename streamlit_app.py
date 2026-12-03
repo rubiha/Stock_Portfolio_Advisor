@@ -16,7 +16,7 @@ from charts import AVG, BENCH, PORTFOLIO, corr_fig, growth_fig, scatter_fig, sec
 st.set_page_config(page_title="Stock portfolio builder", page_icon="📊", layout="wide")
 
 STALE_AFTER_HOURS = 72        # if the committed data is older than this, the app refreshes it itself
-WINDOWS = {"3 months": 3, "6 months": 6, "1 year": 12, "18 months": 18, "2 years": 24, "3 years": 36}
+WINDOWS = {"3 months": 3, "6 months": 6, "1 year": 12, "18 months": 18, "2 years": 24, "3 years": 36, "Custom": None}
 
 
 def setting(name: str, default: str = "") -> str:
@@ -101,6 +101,11 @@ with st.sidebar:
     preset = st.radio("Look-back window", list(WINDOWS), index=4, horizontal=True,
                       help="Performance is measured over this period, ending at the latest price.")
     months = WINDOWS[preset]
+    custom_days = None
+    if months is None:
+        max_days = int((px.index[-1] - px.index[0]).days) - 1
+        custom_days = int(st.number_input("Look-back window in days (calendar days)", 30, max_days, 365, step=1,
+                                          help=f"Any number from 30 to {max_days:,}. 365 = one year."))
     crit = st.multiselect("Ranking criteria", list(CRITERIA), ["sharpe", "cum"],
                           format_func=lambda k: CRITERIA[k][0],
                           help="Each stock gets a 0-100 score: the weighted average of its rank on each criterion.")
@@ -161,7 +166,11 @@ info = u.set_index("Ticker")
 sectors = info["sector"].to_dict()
 
 T = len(px)
-L = min(months_to_days(months), T - 2)
+if custom_days is not None:   # count the trading days in that many calendar days
+    L = int((px.index > px.index[-1] - pd.Timedelta(days=custom_days)).sum())
+else:
+    L = months_to_days(months)
+L = max(5, min(L, T - 2))
 S = months_to_days(mom_months)
 filters = {"min_cum": float(min_cum), "max_dd": float(max_dd) if use_dd else None, "min_sharpe": float(min_sharpe)}
 p = {"size": int(size), "weighting": weighting, "max_pair": None if max_pair >= 1 else float(max_pair),
