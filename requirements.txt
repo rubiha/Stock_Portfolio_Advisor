@@ -7,3 +7,4 @@ plotly>=5.20
 pyarrow>=15
 yfinance>=0.2.54
 lxml>=5.0
+tzdata>=2024.1

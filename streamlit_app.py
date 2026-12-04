@@ -3,6 +3,8 @@ and get a suggested diversified portfolio. Based on the 'Stock Survey & Portfoli
 from __future__ import annotations
 
 import os
+import threading
+import time
 
 import numpy as np
 import pandas as pd
@@ -15,7 +17,8 @@ from charts import AVG, BENCH, PORTFOLIO, corr_fig, growth_fig, scatter_fig, sec
 
 st.set_page_config(page_title="Stock portfolio builder", page_icon="📊", layout="wide")
 
-STALE_AFTER_HOURS = 72        # if the committed data is older than this, the app refreshes it itself
+RETRY_AFTER_MINUTES = 30      # after a failed update, wait this long before trying again
+# When to update (hourly while a market is open, once after its close) is set in stocksdata.py.
 WINDOWS = {"3 months": 3, "6 months": 6, "1 year": 12, "18 months": 18, "2 years": 24, "3 years": 36, "Custom": None}
 
 
@@ -42,16 +45,54 @@ DISCLAIMER = ("**This is not investment advice.** It is an educational tool that
 
 
 # ---------------------------------------------------------------- data (shared by all visitors)
-@st.cache_resource(ttl=6 * 3600, show_spinner="Loading stock prices…")
+@st.cache_resource
+def _refresher() -> dict:
+    """One shared record of the background refresh, for every visitor of this app instance."""
+    return {"lock": threading.Lock(), "thread": None, "last_try": 0.0, "error": None}
+
+
+def _background_refresh(state: dict, markets: list) -> None:
+    try:
+        stocksdata.refresh(markets=markets)
+        state["error"] = None
+    except Exception as exc:                       # keep serving the data we have
+        state["error"] = str(exc)[:200]
+    finally:
+        _load.clear()                              # the next page view reads the new files
+
+
+def start_refresh_if_stale(meta: dict) -> list:
+    """Append new prices in a background thread for each market that is due (hourly while it is open,
+    once after the close). Visitors keep seeing the current data meanwhile. Returns the markets updating."""
+    state = _refresher()
+    with state["lock"]:
+        if state["thread"] is not None and state["thread"].is_alive():
+            return state.get("markets", [])
+        due = stocksdata.markets_due(meta)
+        if not due or time.time() - state["last_try"] < RETRY_AFTER_MINUTES * 60:
+            return []
+        state["last_try"], state["markets"] = time.time(), due
+        state["thread"] = threading.Thread(target=_background_refresh, args=(state, due), daemon=True)
+        state["thread"].start()
+        return due
+
+
+@st.cache_resource(show_spinner="Loading stock prices…")
+def _load(file_stamp: float):
+    return stocksdata.load()
+
+
 def get_data():
-    px, stocks, meta = stocksdata.load()
-    if px is None or stocksdata.age_hours(meta) > STALE_AFTER_HOURS:
-        # Fallback only: normally the daily GitHub Action keeps data/ fresh. Takes a few minutes.
-        try:
-            stocksdata.refresh()
-            px, stocks, meta = stocksdata.load()
-        except Exception as exc:
-            meta = {**meta, "error": str(exc)[:200]}
+    stamp = stocksdata.META_FILE.stat().st_mtime if stocksdata.META_FILE.exists() else 0.0
+    px, stocks, meta = _load(stamp)
+    if px is None:                                  # no data at all yet: must download now (a few minutes)
+        with st.spinner("Downloading prices for the first time. This takes a few minutes…"):
+            try:
+                stocksdata.refresh()
+                _load.clear()
+                px, stocks, meta = _load(stocksdata.META_FILE.stat().st_mtime)
+            except Exception as exc:
+                meta = {**meta, "error": str(exc)[:200]}
     return px, stocks, meta
 
 
@@ -82,6 +123,14 @@ if px is None:
 st.caption(f"Prices up to **{meta.get('last_date', '?')}** · refreshed {str(meta.get('refreshed', '?'))[:16]} UTC · "
            f"{len(stocks)} stocks (US above ${meta.get('min_cap_usd', 10e9) / 1e9:.0f}B company value, "
            f"plus large Tel Aviv stocks) · all returns in US dollars · source: Yahoo Finance, NASDAQ screener")
+refreshing = start_refresh_if_stale(meta)
+age = stocksdata.age_hours(meta)
+if refreshing:
+    names = " and ".join({"US": "US", "TASE": "Tel Aviv"}[m] for m in refreshing)
+    st.caption(f"🔄 Adding the latest {names} prices in the background. Reload the page in a minute to see them.")
+if age > 48 and not refreshing:
+    st.info(f"The prices were last refreshed {age / 24:.0f} days ago. The daily update may have stopped: "
+            "see 'If the data stops updating' in DEPLOY.md in the GitHub repository.", icon="🕒")
 st.warning(DISCLAIMER, icon="⚠️")
 if donate_links:
     st.markdown(f"**Find this useful? Help keep it free:** {donate_links}")

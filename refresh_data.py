@@ -1,4 +1,4 @@
-"""Download the stock list and 5 years of prices into data/ (run daily by GitHub Actions).
+"""Create data/ the first time, then append the newest prices for every market (run daily by GitHub Actions).
 
     python refresh_data.py
 """
@@ -10,7 +10,7 @@ import stocksdata
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
     try:
-        stocks = stocksdata.refresh()
+        stocks = stocksdata.refresh(markets=list(stocksdata.MARKETS))
     except Exception as exc:
         logging.exception("Refresh failed: %s", exc)
         sys.exit(1)

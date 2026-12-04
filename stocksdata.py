@@ -14,9 +14,10 @@ from __future__ import annotations
 import json
 import logging
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from io import StringIO
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import numpy as np
 import pandas as pd
@@ -118,12 +119,13 @@ def universe(min_cap: float = MIN_CAP_USD) -> pd.DataFrame:
 
 
 # ---------------------------------------------------------------- prices
-def _closes(tickers: list[str], period: str = HISTORY, batch: int = 100) -> pd.DataFrame:
+def _closes(tickers: list[str], period: str = HISTORY, batch: int = 100, start: str | None = None) -> pd.DataFrame:
     """Adjusted daily closes for many tickers, in batches, with retries for the ones that failed."""
     import yfinance as yf
 
     def grab(chunk):
-        df = yf.download(chunk, period=period, interval="1d", auto_adjust=True, progress=False,
+        when = {"start": start} if start else {"period": period}
+        df = yf.download(chunk, **when, interval="1d", auto_adjust=True, progress=False,
                          threads=True, group_by="column")
         if df is None or df.empty:
             return pd.DataFrame()
@@ -150,6 +152,8 @@ def _closes(tickers: list[str], period: str = HISTORY, batch: int = 100) -> pd.D
             except Exception as exc:
                 log.warning("retry failed: %s", exc)
             time.sleep(2)
+    if not any(len(o) for o in out):
+        raise RuntimeError("no prices downloaded (Yahoo may be limiting requests; will try again later)")
     px = pd.concat([o for o in out if len(o)], axis=1)
     px = px.loc[:, ~px.columns.duplicated()]
     px.index = pd.to_datetime(px.index).tz_localize(None).normalize()
@@ -162,35 +166,184 @@ def _one_calendar(px: pd.DataFrame, min_share: float = 0.5) -> pd.DataFrame:
     return px.loc[share >= min_share]
 
 
-def refresh(min_cap: float = MIN_CAP_USD) -> pd.DataFrame:
-    """Download everything and write the data files. Returns the stock table."""
-    DATA_DIR.mkdir(exist_ok=True)
-    u = universe(min_cap)
-    log.info("universe: %d stocks", len(u))
-    tickers = u["Ticker"].tolist() + list(BENCHMARKS) + ["ILS=X"]
-    px = _closes(tickers)
-    if px.empty or px.shape[1] < 20:
-        raise RuntimeError(f"price download returned only {px.shape[1]} series")
-    # Tel Aviv: agorot -> shekels -> dollars (ILS=X is shekels per dollar)
+# ---------------------------------------------------------------- market hours
+# Regular sessions (local time). Tel Aviv trades Monday-Friday since January 2026, shorter on Fridays.
+# Public holidays are not listed: on a holiday an update simply finds no new prices.
+MARKETS = {
+    "US":   {"tz": "America/New_York", "open": (9, 30),
+             "close": {0: (16, 0), 1: (16, 0), 2: (16, 0), 3: (16, 0), 4: (16, 0)}, "extra": ["SPY", "QQQ"]},
+    "TASE": {"tz": "Asia/Jerusalem", "open": (9, 59),
+             "close": {0: (17, 30), 1: (17, 30), 2: (17, 30), 3: (17, 30), 4: (14, 0)},
+             "extra": ["^TA125.TA", "ILS=X"]},
+}
+SETTLE_MINUTES = 20          # after the close, wait this long, then take the final closing prices
+UPDATE_EVERY_HOURS = 1.0     # while a market is open, update its prices this often
+LIST_EVERY_DAYS = 7          # how often the list of US stocks (company value >= $10B) is checked
+KEEP_YEARS = 5
+
+
+def market_of(ticker: str) -> str:
+    return "TASE" if ticker.endswith(".TA") else "US"
+
+
+def market_status(market: str, now: datetime | None = None):
+    """(open now?, time of the last completed session's close + settle time, in UTC)."""
+    m = MARKETS[market]
+    now = now or datetime.now(timezone.utc)
+    local = now.astimezone(ZoneInfo(m["tz"]))
+    is_open, last_close = False, None
+    for back in range(0, 10):
+        day = (local - timedelta(days=back)).date()
+        if day.weekday() not in m["close"]:
+            continue
+        opens = datetime(day.year, day.month, day.day, *m["open"], tzinfo=local.tzinfo)
+        closes = datetime(day.year, day.month, day.day, *m["close"][day.weekday()], tzinfo=local.tzinfo)
+        settled = closes + timedelta(minutes=SETTLE_MINUTES)
+        if back == 0 and opens <= local < settled:
+            is_open = True
+        if settled <= local:
+            last_close = settled.astimezone(timezone.utc)
+            break
+    return is_open, last_close
+
+
+def _time(stamp):
+    try:
+        t = datetime.fromisoformat(stamp)
+        return t if t.tzinfo else t.replace(tzinfo=timezone.utc)
+    except Exception:
+        return None
+
+
+def markets_due(meta: dict, now: datetime | None = None) -> list[str]:
+    """Markets whose prices should be updated now: every hour while the market is open, once more
+    after it closes (final prices), and straight away if a whole session is missing."""
+    now = now or datetime.now(timezone.utc)
+    due = []
+    for mk in MARKETS:
+        last = _time((meta.get("updated") or {}).get(mk)) or _time(meta.get("refreshed"))
+        is_open, last_close = market_status(mk, now)
+        if last is None or (last_close and last < last_close):
+            due.append(mk)
+        elif is_open and (now - last).total_seconds() >= UPDATE_EVERY_HOURS * 3600:
+            due.append(mk)
+    return due
+
+
+# ---------------------------------------------------------------- writing the files
+def _to_usd(px: pd.DataFrame) -> pd.DataFrame:
+    """Tel Aviv: agorot -> shekels -> dollars (ILS=X is shekels per dollar)."""
     fx = px.pop("ILS=X").ffill().bfill() if "ILS=X" in px else None
     ta = [c for c in px.columns if c.endswith(".TA")]
-    if fx is not None and ta:
-        px[ta] = px[ta].div(100.0).div(fx, axis=0)
+    if fx is not None and fx.notna().any() and ta:
+        px[ta] = px[ta].div(100.0).div(fx.reindex(px.index).ffill().bfill(), axis=0)
     else:
         px = px.drop(columns=ta)
-    px = _one_calendar(px).astype("float32")
+    return px
+
+
+def _tidy_calendar(px: pd.DataFrame) -> pd.DataFrame:
+    """Drop old days on which fewer than half the stocks traded (Sundays when only Tel Aviv was open
+    before 2026). The last week is left alone: today's row may so far hold one market's prices only."""
+    recent = px.index >= px.index[-1] - pd.Timedelta(days=7)
+    share = px.notna().sum(axis=1) / max(px.notna().any().sum(), 1)
+    return px.loc[recent | (share >= 0.5)]
+
+
+def _write(px: pd.DataFrame, u: pd.DataFrame, meta: dict) -> pd.DataFrame:
+    px = px.loc[px.index >= px.index[-1] - pd.Timedelta(days=365 * KEEP_YEARS + 7)]
+    px = _tidy_calendar(px.sort_index()).astype("float32")
     u = u[u["Ticker"].isin(px.columns)].copy()
     u["last_price_usd"] = [float(px[t].dropna().iloc[-1]) for t in u["Ticker"]]
     tmp = PRICES_FILE.with_suffix(".tmp")
     px.to_parquet(tmp, compression="zstd")
     tmp.replace(PRICES_FILE)
     u.to_csv(STOCKS_FILE, index=False)
-    meta = {"refreshed": datetime.now(timezone.utc).isoformat(timespec="minutes"),
-            "last_date": px.index[-1].strftime("%Y-%m-%d"), "first_date": px.index[0].strftime("%Y-%m-%d"),
-            "stocks": int(len(u)), "benchmarks": [b for b in BENCHMARKS if b in px.columns],
-            "min_cap_usd": min_cap}
-    META_FILE.write_text(json.dumps(meta, indent=1))
+    now = datetime.now(timezone.utc).isoformat(timespec="minutes")
+    meta = {**meta, "refreshed": now, "last_date": px.index[-1].strftime("%Y-%m-%d"),
+            "first_date": px.index[0].strftime("%Y-%m-%d"), "stocks": int(len(u)),
+            "benchmarks": [b for b in BENCHMARKS if b in px.columns]}
+    META_FILE.write_text(json.dumps(meta, indent=1))       # written last: readers key on this file
     return u
+
+
+def _readjust(old: pd.DataFrame, new: pd.DataFrame) -> pd.DataFrame:
+    """Prices are adjusted for splits and dividends backwards from the newest day, so after a split or a
+    dividend Yahoo's whole history shifts by a constant factor. Instead of downloading the history again,
+    compare the overlapping days and rescale the stored history of that stock by the same factor."""
+    old = old.copy()
+    common = [c for c in new.columns if c in old.columns]
+    for c in common:
+        o = old[c].dropna()
+        if o.empty:
+            continue
+        days = new.index.intersection(o.index[:-1])          # the stored last day may be a mid-session price
+        if len(days) == 0:
+            continue
+        ratio = (new.loc[days, c] / o.loc[days]).replace([np.inf, -np.inf], np.nan).dropna()
+        if len(ratio):
+            f = float(ratio.median())
+            if np.isfinite(f) and f > 0 and abs(f - 1) > 5e-4:
+                old[c] = old[c] * f
+                log.info("%s: history rescaled by %.4f (split or dividend)", c, f)
+    return old
+
+
+def refresh(min_cap: float = MIN_CAP_USD, markets: list[str] | None = None) -> pd.DataFrame:
+    """Bring the data files up to date and return the stock table.
+    First time: the stock list and 5 years of prices. After that only new prices are appended, for
+    the markets given (default: the ones markets_due() says are due), plus full history only for stocks
+    that newly join the list."""
+    DATA_DIR.mkdir(exist_ok=True)
+    old_px, old_u, meta = load()
+    now = datetime.now(timezone.utc)
+    stamp = now.isoformat(timespec="minutes")
+    if old_px is None:                                       # first run: everything
+        u = universe(min_cap)
+        px = _closes(u["Ticker"].tolist() + list(BENCHMARKS) + ["ILS=X"])
+        if px.empty or px.shape[1] < 20:
+            raise RuntimeError(f"price download returned only {px.shape[1]} series")
+        return _write(_to_usd(px), u, {"min_cap_usd": min_cap, "list_checked": stamp,
+                                       "updated": {m: stamp for m in MARKETS}})
+
+    markets = markets if markets is not None else markets_due(meta, now)
+    if not markets:
+        return old_u
+    u = old_u
+    tickers = [t for t in u["Ticker"] if market_of(t) in markets]
+    extras = [x for m in markets for x in MARKETS[m]["extra"]]
+    cols = [c for c in tickers + extras if c in old_px.columns]
+    last_seen = old_px[cols].apply(lambda s: s.last_valid_index()).dropna().min() if cols else old_px.index[-1]
+    start = (pd.Timestamp(last_seen) - pd.Timedelta(days=10)).strftime("%Y-%m-%d")
+    new = _closes(tickers + extras, start=start)
+    if "TASE" in markets and "ILS=X" not in new:
+        new = new.drop(columns=[c for c in new.columns if c.endswith(".TA")])
+    new = _to_usd(new)
+    if new.shape[1] < 0.5 * max(len(tickers), 1):
+        raise RuntimeError(f"update returned only {new.shape[1]} of {len(tickers)} stocks")
+    new = new[[c for c in new.columns if c in old_px.columns]]
+    px = new.combine_first(_readjust(old_px, new))              # newest prices win, history kept
+    log.info("appended %s: %d stocks, last date %s", "+".join(markets), new.shape[1], new.index[-1].date())
+
+    # Now and then: stocks that newly reached the size limit join (their history is downloaded once).
+    if "US" in markets and (_time(meta.get("list_checked")) is None
+                            or now - _time(meta["list_checked"]) > timedelta(days=LIST_EVERY_DAYS)):
+        try:
+            fresh = universe(min_cap)
+            if len(fresh) > 0.5 * len(u):
+                added = fresh[~fresh["Ticker"].isin(px.columns)]
+                if len(added):
+                    hist = _closes(added["Ticker"].tolist() + (["ILS=X"] if added["market"].eq("TASE").any() else []))
+                    hist = _to_usd(hist)
+                    px = px.join(hist[[c for c in hist.columns if c not in px.columns]], how="outer")
+                    log.info("added %d new stocks", hist.shape[1])
+                u = fresh
+                meta = {**meta, "list_checked": stamp}
+        except Exception as exc:                             # keep the current list
+            log.warning("stock list check skipped: %s", exc)
+
+    meta = {**meta, "updated": {**(meta.get("updated") or {}), **{m: stamp for m in markets}}}
+    return _write(px, u, meta)
 
 
 def load():
