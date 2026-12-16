@@ -576,7 +576,7 @@ HPQ,HP Inc. Common Stock,Technology,26007487208.0,29.36,NYSE,26.93000030517578
 HRL,Hormel Foods Corporation Common Stock,Consumer Staples,10492996835.0,19.065,NYSE,18.924999237060547
 HSBC,HSBC Holdings plc. Common Stock,Finance,273328066601.0,79.61,NYSE,75.98999786376953
 HSY,The Hershey Company Common Stock,Consumer Staples,35904141593.0,178.645,NYSE,175.86000061035156
-HUBB,Hubbell Inc Common Stock,Technology,22106178644.0,418.4,NYSE,420.57000732421875
+HUBB,Hubbell Inc Common Stock,Technology,22106178644.0,418.4,NYSE,411.9200134277344
 HUM,Humana Inc. Common Stock,Health Care,51037876088.0,424.95,NYSE,409.80999755859375
 HWM,Howmet Aerospace Inc. Common Stock,Industrials,88252792546.0,221.93,NYSE,239.8249969482422
 HZN,Bright Horizon Energy Corporation Common Stock,Utilities,10548318629.0,77.15,NYSE,76.80000305175781
@@ -790,7 +790,7 @@ SCHW,Charles Schwab Corporation (The) Common Stock,Finance,159569412327.0,92.45,
 SCI,Service Corporation International Common Stock,Consumer Discretionary,10038795891.0,73.865,NYSE,71.62000274658203
 SE,Sea Limited American Depositary Shares each representing one Class A Ordinary Share,Consumer Discretionary,42567674279.0,69.5,NYSE,73.2699966430664
 SGI,Somnigroup International Inc. Common Stock,Consumer Discretionary,14145404511.0,61.435,NYSE,60.790000915527344
-SHEL,Shell PLC American Depositary Shares (each representing two (2) Ordinary Shares),Energy,276624000000.0,97.92,NYSE,90.71790313720703
+SHEL,Shell PLC American Depositary Shares (each representing two (2) Ordinary Shares),Energy,276624000000.0,97.92,NYSE,89.87999725341797
 SHG,Shinhan Financial Group Co Ltd American Depositary Shares,Finance,31136287102.0,66.325,NYSE,59.81999969482422
 SHW,Sherwin-Williams Company (The) Common Stock,Consumer Discretionary,83270576657.0,344.68,NYSE,340.6600036621094
 SJM,The J.M. Smucker Company Common Stock,Consumer Staples,14128273467.0,132.1,NYSE,127.17500305175781
@@ -931,30 +931,30 @@ YUMC,Yum China Holdings Inc. Common Stock,Consumer Discretionary,17419039960.0,5
 ZBH,Zimmer Biomet Holdings Inc. Common Stock,Health Care,19789332799.0,104.565,NYSE,105.66000366210938
 ZTO,ZTO Express (Cayman) Inc. American Depositary Shares each representing one Class A ordinary share.,Industrials,16133269022.0,20.955,NYSE,20.81999969482422
 ZTS,Zoetis Inc. Class A Common Stock,Health Care,33254741893.0,81.8445,NYSE,78.77999877929688
-ESLT.TA,Elbit Systems,Industrials,,,TASE,819.0267333984375
-ICL.TA,ICL Group,Basic Materials,,,TASE,4.481410980224609
-NVMI.TA,Nova,Technology,,,TASE,293.393310546875
-CAMT.TA,Camtek,Technology,,,TASE,83.05706787109375
-NICE.TA,NICE,Technology,,,TASE,87.0826416015625
-TEVA.TA,Teva Pharmaceutical,Health Care,,,TASE,39.456546783447266
-ELAL.TA,El Al Israel Airlines,Industrials,,,TASE,6.390598773956299
-AZRG.TA,Azrieli Group,Real Estate,,,TASE,103.89533233642578
-FIBI.TA,First International Bank,Finance,,,TASE,61.0940055847168
-LUMI.TA,Bank Leumi,Finance,,,TASE,21.81209945678711
-POLI.TA,Bank Hapoalim,Finance,,,TASE,21.610820770263672
-DSCT.TA,Israel Discount Bank,Finance,,,TASE,8.992422103881836
-MZTF.TA,Mizrahi Tefahot Bank,Finance,,,TASE,62.51479721069336
-BEZQ.TA,Bezeq,Telecommunications,,,TASE,2.2472176551818848
-PHOE.TA,Phoenix Holdings,Finance,,,TASE,52.687660217285156
-HARL.TA,Harel Insurance,Finance,,,TASE,55.47004318237305
-MMHD.TA,Menora Mivtachim,Finance,,,TASE,159.09898376464844
-MLSR.TA,Melisron,Real Estate,,,TASE,128.75917053222656
-BIG.TA,Big Shopping Centers,Real Estate,,,TASE,219.3345947265625
-AMOT.TA,Amot Investments,Real Estate,,,TASE,5.757163047790527
-NVPT.TA,Navitas Petroleum,Energy,,,TASE,34.03977966308594
-NWMD.TA,NewMed Energy,Energy,,,TASE,5.120767116546631
-SPEN.TA,Shapir Engineering,Industrials,,,TASE,12.40231990814209
-ILCO.TA,Israel Corporation,Basic Materials,,,TASE,25.124319076538086
-ORA.TA,Ormat Technologies,Utilities,,,TASE,84.65545654296875
-STRS.TA,Strauss Group,Consumer Staples,,,TASE,34.631778717041016
-SAE.TA,Shufersal,Consumer Staples,,,TASE,8.705304145812988
+ESLT.TA,Elbit Systems,Industrials,,,TASE,814.2294311523438
+ICL.TA,ICL Group,Basic Materials,,,TASE,4.471031188964844
+NVMI.TA,Nova,Technology,,,TASE,303.2923278808594
+CAMT.TA,Camtek,Technology,,,TASE,85.05288696289062
+NICE.TA,NICE,Technology,,,TASE,85.17093658447266
+TEVA.TA,Teva Pharmaceutical,Health Care,,,TASE,38.95552062988281
+ELAL.TA,El Al Israel Airlines,Industrials,,,TASE,6.525049686431885
+AZRG.TA,Azrieli Group,Real Estate,,,TASE,102.22872924804688
+FIBI.TA,First International Bank,Finance,,,TASE,61.4434814453125
+LUMI.TA,Bank Leumi,Finance,,,TASE,21.859359741210938
+POLI.TA,Bank Hapoalim,Finance,,,TASE,21.70884895324707
+DSCT.TA,Israel Discount Bank,Finance,,,TASE,9.01584243774414
+MZTF.TA,Mizrahi Tefahot Bank,Finance,,,TASE,62.44688034057617
+BEZQ.TA,Bezeq,Telecommunications,,,TASE,2.206299066543579
+PHOE.TA,Phoenix Holdings,Finance,,,TASE,52.47190475463867
+HARL.TA,Harel Insurance,Finance,,,TASE,55.068939208984375
+MMHD.TA,Menora Mivtachim,Finance,,,TASE,157.7993621826172
+MLSR.TA,Melisron,Real Estate,,,TASE,126.575927734375
+BIG.TA,Big Shopping Centers,Real Estate,,,TASE,216.02606201171875
+AMOT.TA,Amot Investments,Real Estate,,,TASE,5.740036964416504
+NVPT.TA,Navitas Petroleum,Energy,,,TASE,33.672916412353516
+NWMD.TA,NewMed Energy,Energy,,,TASE,5.02880334854126
+SPEN.TA,Shapir Engineering,Industrials,,,TASE,12.327061653137207
+ILCO.TA,Israel Corporation,Basic Materials,,,TASE,24.89316749572754
+ORA.TA,Ormat Technologies,Utilities,,,TASE,84.4921646118164
+STRS.TA,Strauss Group,Consumer Staples,,,TASE,34.02705764770508
+SAE.TA,Shufersal,Consumer Staples,,,TASE,8.697114944458008
