@@ -9,11 +9,11 @@ ADSK,Autodesk Inc. Common Stock,Technology,48012640000.0,230.83,NASDAQ,216.80999
 AEP,American Electric Power Company Inc. Common Stock,Utilities,67559381763.0,124.07,NASDAQ,121.52999877929688
 AFRM,Affirm Holdings Inc. Class A Common Stock,Finance,20893428999.0,61.63,NASDAQ,66.1500015258789
 AGNC,AGNC Investment Corp. Common Stock,Real Estate,10088540685.0,7.92,NASDAQ,7.630000114440918
-AGNCL,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 7.75% Series G Fixed-Rate Reset Cumulative Redeemable Preferred Stock,Real Estate,29794313966.0,23.39,NASDAQ,23.030000686645508
+AGNCL,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 7.75% Series G Fixed-Rate Reset Cumulative Redeemable Preferred Stock,Real Estate,29794313966.0,23.39,NASDAQ,23.110000610351562
 AGNCM,AGNC Investment Corp. Depositary Shares rep 6.875% Series D Fixed-to-Floating Cumulative Redeemable Preferred Stock,Real Estate,29998122869.0,23.55,NASDAQ,23.600000381469727
 AGNCN,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 7.00% Series C Fixed-To-Floating Rate Cumulative Redeemable Preferred Stock,Real Estate,31921569389.0,25.06,NASDAQ,25.15999984741211
 AGNCO,AGNC Investment Corp. Depositary Shares each representing a 1/1000th interest in a share of 6.50% Series E Fixed-to-Floating Cumulative Redeemable Preferred Stock,Real Estate,31577641865.0,24.79,NASDAQ,24.8799991607666
-AGNCP,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 6.125% Series F Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,Real Estate,30635025690.0,24.05,NASDAQ,24.15999984741211
+AGNCP,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 6.125% Series F Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,Real Estate,30635025690.0,24.05,NASDAQ,24.200000762939453
 AGNCZ,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 8.75% Series H Fixed-Rate Cumulative Redeemable Preferred Stock,Real Estate,30010860926.0,23.56,NASDAQ,23.5
 AKAM,Akamai Technologies Inc. Common Stock,Consumer Discretionary,15569539441.0,107.95,NASDAQ,110.3499984741211
 ALAB,Astera Labs Inc. Common Stock,Technology,31312208736.0,179.15,NASDAQ,207.41000366210938
@@ -41,15 +41,15 @@ BKNG,Booking Holdings Inc. Common Stock,Consumer Discretionary,112782295624.0,15
 BKR,Baker Hughes Company Class A Common Stock,Consumer Discretionary,46386695474.0,46.71,NASDAQ,44.38999938964844
 BMRN,BioMarin Pharmaceutical Inc. Common Stock,Health Care,12907817074.0,66.64,NASDAQ,65.19999694824219
 BNTX,BioNTech SE American Depositary Share,Health Care,22432549884.0,89.3,NASDAQ,83.18000030517578
-BPYPM,Brookfield Property Partners L.P. 6.25% Class A Cumulative Redeemable Preferred Units Series 1,Finance,18277424292.0,14.755,NASDAQ,15.130000114440918
-BPYPN,Brookfield Property Partners L.P. 5.750% Class A Cumulative Redeemable Perpetual Preferred Units Series 3,Finance,15855712026.0,12.8,NASDAQ,12.5
-BPYPO,Brookfield Property Partners L.P. 6.375% Class A Cumulative Redeemable Perpetual Preferred Units Series 2,Finance,17082052253.0,13.79,NASDAQ,13.640000343322754
-BPYPP,Brookfield Property Partners L.P. 6.50% Class A Cumulative Redeemable Perpetual Preferred Units,Finance,17490832328.0,14.12,NASDAQ,13.75
-BRKRP,Bruker Corporation 6.375% Mandatory Convertible Preferred Stock Series A,Industrials,60957612749.0,399.14,NASDAQ,422.05999755859375
+BPYPM,Brookfield Property Partners L.P. 6.25% Class A Cumulative Redeemable Preferred Units Series 1,Finance,18277424292.0,14.755,NASDAQ,14.723299980163574
+BPYPN,Brookfield Property Partners L.P. 5.750% Class A Cumulative Redeemable Perpetual Preferred Units Series 3,Finance,15855712026.0,12.8,NASDAQ,12.250100135803223
+BPYPO,Brookfield Property Partners L.P. 6.375% Class A Cumulative Redeemable Perpetual Preferred Units Series 2,Finance,17082052253.0,13.79,NASDAQ,13.40999984741211
+BPYPP,Brookfield Property Partners L.P. 6.50% Class A Cumulative Redeemable Perpetual Preferred Units,Finance,17490832328.0,14.12,NASDAQ,13.59000015258789
+BRKRP,Bruker Corporation 6.375% Mandatory Convertible Preferred Stock Series A,Industrials,60957612749.0,399.14,NASDAQ,427.80999755859375
 BSP,Bending Spoons S.p.A. Ordinary Shares,Technology,28748396419.0,39.545,NASDAQ,40.06999969482422
 BSY,Bentley Systems Incorporated Class B Common Stock,Technology,12312260058.0,40.71,NASDAQ,38.68000030517578
 BTSG,BrightSpring Health Services Inc. Common Stock,Health Care,13534933308.0,68.02,NASDAQ,67.77999877929688
-BTSGU,BrightSpring Health Services Inc. Tangible Equity Unit,Health Care,43987538329.0,221.06,NASDAQ,223.42999267578125
+BTSGU,BrightSpring Health Services Inc. Tangible Equity Unit,Health Care,43987538329.0,221.06,NASDAQ,222.55999755859375
 CART,Maplebear Inc. Common Stock,Consumer Discretionary,13331739271.0,56.34,NASDAQ,56.810001373291016
 CASY,Casey's General Stores Inc. Common Stock,Consumer Discretionary,27346221656.0,741.31,NASDAQ,748.489990234375
 CBRS,Cerebras Systems Inc. Class A Common Stock,Technology,24407257880.0,100.44,NASDAQ,127.61000061035156
@@ -133,10 +133,10 @@ GSAT,Globalstar Inc. Common Stock,Consumer Discretionary,11180965907.0,86.26,NAS
 HALO,Halozyme Therapeutics Inc. Common Stock,Health Care,11499048600.0,100.86,NASDAQ,100.41999816894531
 HAS,Hasbro Inc. Common Stock,Consumer Discretionary,16414273445.0,117.36,NASDAQ,117.9000015258789
 HBAN,Huntington Bancshares Incorporated Common Stock,Finance,27268189506.0,13.53,NASDAQ,12.84000015258789
-HBANL,Huntington Bancshares Incorporated Depositary Shares Each Representing a 1/40th Interest in a Share of 6.875% Series J Non-Cumulative Perpetual Preferred Stock,Finance,49618834120.0,24.62,NASDAQ,24.540000915527344
-HBANM,Huntington Bancshares Incorporated Depositary Shares each representing a 1/1000th interest in a share of Huntington Series I Preferred Stock,Finance,36276970518.0,18.0,NASDAQ,17.75
-HBANP,Huntington Bancshares Incorporated Depositary Shares 4.500% Series H Non-Cumulative Perpetual Preferred Stock,Finance,30553270725.0,15.16,NASDAQ,14.890000343322754
-HBANZ,Huntington Bancshares Incorporated Depositary Shares Each Representing a 1/1000th Interest in a Share of 5.50% Series L Non-Cumulative Perpetual Preferred Stock,Finance,34664660717.0,17.2,NASDAQ,16.989999771118164
+HBANL,Huntington Bancshares Incorporated Depositary Shares Each Representing a 1/40th Interest in a Share of 6.875% Series J Non-Cumulative Perpetual Preferred Stock,Finance,49618834120.0,24.62,NASDAQ,24.469999313354492
+HBANM,Huntington Bancshares Incorporated Depositary Shares each representing a 1/1000th interest in a share of Huntington Series I Preferred Stock,Finance,36276970518.0,18.0,NASDAQ,17.8799991607666
+HBANP,Huntington Bancshares Incorporated Depositary Shares 4.500% Series H Non-Cumulative Perpetual Preferred Stock,Finance,30553270725.0,15.16,NASDAQ,15.050000190734863
+HBANZ,Huntington Bancshares Incorporated Depositary Shares Each Representing a 1/1000th Interest in a Share of 5.50% Series L Non-Cumulative Perpetual Preferred Stock,Finance,34664660717.0,17.2,NASDAQ,17.010000228881836
 HLT,Hilton Worldwide Holdings Inc. Common Stock,Consumer Discretionary,81345367144.0,365.59,NASDAQ,350.2900085449219
 HON,Honeywell International Inc. Common Stock,Industrials,72087987364.0,227.15,NASDAQ,215.94000244140625
 HONA,Honeywell Aerospace Inc. Common Stock,Industrials,51860067733.0,163.58,NASDAQ,166.47999572753906
@@ -177,7 +177,7 @@ LSCC,Lattice Semiconductor Corporation Common Stock,Technology,19457896786.0,136
 MANH,Manhattan Associates Inc. Common Stock,Technology,14433605981.0,248.59,NASDAQ,233.80999755859375
 MAR,Marriott International Class A Common Stock,Consumer Discretionary,108458276972.0,421.19,NASDAQ,395.7699890136719
 MCHP,Microchip Technology Incorporated Common Stock,Technology,31113264756.0,57.17,NASDAQ,59.29999923706055
-MCHPP,Microchip Technology Incorporated Depositary Shares Each Representing a 1/20th Interest in a Share of 7.50% Series A Mandatory Convertible Preferred Stock,Technology,27483184319.0,50.4998,NASDAQ,52.209999084472656
+MCHPP,Microchip Technology Incorporated Depositary Shares Each Representing a 1/20th Interest in a Share of 7.50% Series A Mandatory Convertible Preferred Stock,Technology,27483184319.0,50.4998,NASDAQ,55.25
 MDB,MongoDB Inc. Class A Common Stock,Technology,20934743309.0,260.03,NASDAQ,259.25
 MDGL,Madrigal Pharmaceuticals Inc. Common Stock,Health Care,10749479353.0,462.75,NASDAQ,464.8399963378906
 MDLN,Medline Inc. Class A Common Stock,Health Care,52323486645.0,39.78,NASDAQ,41.58000183105469
@@ -249,7 +249,7 @@ SHOP,Shopify Inc. Class A Subordinate Voting Shares,Technology,188089518301.0,14
 SIRI,SiriusXM Holdings Inc. Common Stock,Consumer Discretionary,10855061426.0,32.26,NASDAQ,30.90999984741211
 SITM,SiTime Corporation Common Stock,Technology,12306550474.0,135.79,NASDAQ,155.24000549316406
 SKHY,SK hynix Inc. American Depositary Shares,Technology,907947753350.0,124.57,NASDAQ,128.35000610351562
-SLMBP,SLM Corporation Floating Rate Non-Cumulative Preferred Stock Series B,Finance,11891804301.0,65.0461,NASDAQ,66.22000122070312
+SLMBP,SLM Corporation Floating Rate Non-Cumulative Preferred Stock Series B,Finance,11891804301.0,65.0461,NASDAQ,66.63500213623047
 SMCI,Super Micro Computer Inc. Common Stock,Technology,14740323926.0,22.36,NASDAQ,23.040000915527344
 SMCIP,Super Micro Computer Inc. Depositary Shares representing a 1/20th Interest in a Share of 7% Series A Mandatory Convertible Preferred Stock,Technology,25960373712.0,39.38,NASDAQ,40.4900016784668
 SMMT,Summit Therapeutics Inc. Common Stock,Health Care,19810152249.0,24.77,NASDAQ,22.610000610351562
@@ -290,9 +290,9 @@ TXRH,Texas Roadhouse Inc. Common Stock,Consumer Discretionary,12294914006.0,187.
 UAL,United Airlines Holdings Inc. Common Stock,Consumer Discretionary,33191209350.0,102.16,NASDAQ,104.75
 ULTA,Ulta Beauty Inc. Common Stock,Consumer Discretionary,26725451698.0,636.53,NASDAQ,618.47998046875
 UTHR,United Therapeutics Corporation Common Stock,Health Care,23211281557.0,545.01,NASDAQ,555.1099853515625
-VLYPN,Valley National Bancorp 8.250% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock Series C,Finance,13749641533.0,25.01,NASDAQ,24.15999984741211
+VLYPN,Valley National Bancorp 8.250% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock Series C,Finance,13749641533.0,25.01,NASDAQ,24.3799991607666
 VLYPO,Valley National Bancorp 5.50% Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock Series B,Finance,12727077228.0,23.15,NASDAQ,22.6200008392334
-VLYPP,Valley National Bancorp 6.25% Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock Series A,Finance,13230112894.0,24.065,NASDAQ,23.729999542236328
+VLYPP,Valley National Bancorp 6.25% Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock Series A,Finance,13230112894.0,24.065,NASDAQ,23.81999969482422
 VNOM,Viper Energy Inc. Class A Common Stock,Energy,15016651118.0,41.655,NASDAQ,37.630001068115234
 VOD,Vodafone Group Plc American Depositary Shares,Telecommunications,33005665000.0,14.245,NASDAQ,15.350000381469727
 VRSK,Verisk Analytics Inc. Common Stock,Technology,27097939863.0,211.23,NASDAQ,206.86000061035156
@@ -346,8 +346,8 @@ APD,Air Products and Chemicals Inc. Common Stock,Basic Materials,66325891470.0,2
 APG,APi Group Corporation Common Stock,Consumer Discretionary,18358407416.0,43.17,NYSE,44.470001220703125
 APH,Amphenol Corporation Common Stock,Technology,180873382021.0,73.25,NYSE,73.61000061035156
 APO,Apollo Global Management Inc. (New) Common Stock,Finance,66270153228.0,112.24,NYSE,106.3499984741211
-APOS,Apollo Global Management Inc. 7.625% Fixed-Rate Resettable Junior Subordinated Notes due 2053,Finance,14084582522.0,24.73,NYSE,24.200000762939453
-AQNB,Algonquin Power & Utilities Corp. 6.20% Fixed-to-Floating Subordinated Notes Series 2019-A due July 1 2079,Utilities,19524193958.0,25.4213,NYSE,24.920000076293945
+APOS,Apollo Global Management Inc. 7.625% Fixed-Rate Resettable Junior Subordinated Notes due 2053,Finance,14084582522.0,24.73,NYSE,24.170000076293945
+AQNB,Algonquin Power & Utilities Corp. 6.20% Fixed-to-Floating Subordinated Notes Series 2019-A due July 1 2079,Utilities,19524193958.0,25.4213,NYSE,24.950000762939453
 AR,Antero Resources Corporation Common Stock,Energy,11072252800.0,36.05,NYSE,31.950000762939453
 ARES,Ares Management Corporation Class A Common Stock,Finance,42376615915.0,128.29,NYSE,122.41000366210938
 ARMK,Aramark Common Stock,Consumer Discretionary,15227338600.0,57.805,NYSE,57.310001373291016
@@ -390,8 +390,8 @@ BMNP,BitMine Immersion Technologies Inc. 9.5% Series A Perpetual Preferred Stock
 BMO,Bank Of Montreal Common Stock,Finance,105573784225.0,152.97,NYSE,144.13999938964844
 BMY,Bristol-Myers Squibb Company Common Stock,Health Care,124699456120.0,61.005,NYSE,53.459999084472656
 BN,Brookfield Corporation Ltd. Class A Limited Voting Shares,Real Estate,71678143675.0,40.735,NYSE,40.38999938964844
-BNH,Brookfield Finance Inc. 4.625% Subordinated Notes due October 16 2080,Real Estate,19993387743.0,13.26,NYSE,13.489999771118164
-BNJ,Brookfield Finance Inc. 4.50% Perpetual Subordinated Notes,Real Estate,19691828350.0,13.06,NYSE,13.100000381469727
+BNH,Brookfield Finance Inc. 4.625% Subordinated Notes due October 16 2080,Real Estate,19993387743.0,13.26,NYSE,13.300000190734863
+BNJ,Brookfield Finance Inc. 4.50% Perpetual Subordinated Notes,Real Estate,19691828350.0,13.06,NYSE,13.199999809265137
 BNS,Bank Nova Scotia Halifax Pfd 3 Ordinary Shares,Finance,97192125800.0,80.31,NYSE,77.80999755859375
 BNY,The Bank of New York Mellon Corporation Common Stock,Finance,94158685706.0,139.93,NYSE,135.3800048828125
 BP,BP p.l.c. Common Stock,Energy,115791061636.0,44.23,NYSE,40.34000015258789
@@ -484,7 +484,7 @@ DT,Dynatrace Inc. Common Stock,Technology,13397421570.0,46.69,NYSE,50.1100006103
 DTE,DTE Energy Company Common Stock,Utilities,28261260692.0,135.765,NYSE,132.1999969482422
 DTM,DT Midstream Inc. Common Stock,Utilities,12062288599.0,118.24,NYSE,115.91999816894531
 DUK,Duke Energy Corporation (Holding Company) Common Stock,Utilities,100636949894.0,129.07,NYSE,123.91999816894531
-DUKB,Duke Energy Corporation 5.625% Junior Subordinated Debentures due 2078,Utilities,15539586359.0,19.93,NYSE,19.93000030517578
+DUKB,Duke Energy Corporation 5.625% Junior Subordinated Debentures due 2078,Utilities,15539586359.0,19.93,NYSE,20.0
 DVA,DaVita Inc. Common Stock,Health Care,10091047000.0,160.43,NYSE,155.4499969482422
 DVN,Devon Energy Corporation Common Stock,Energy,49104591046.0,43.085,NYSE,39.43000030517578
 E,ENI S.p.A. Common Stock,Energy,83302739480.0,52.945,NYSE,48.2400016784668
@@ -576,7 +576,7 @@ HPQ,HP Inc. Common Stock,Technology,26007487208.0,29.36,NYSE,28.360000610351562
 HRL,Hormel Foods Corporation Common Stock,Consumer Staples,10492996835.0,19.065,NYSE,18.200000762939453
 HSBC,HSBC Holdings plc. Common Stock,Finance,273328066601.0,79.61,NYSE,74.27999877929688
 HSY,The Hershey Company Common Stock,Consumer Staples,35904141593.0,178.645,NYSE,167.27999877929688
-HUBB,Hubbell Inc Common Stock,Technology,22106178644.0,418.4,NYSE,411.9200134277344
+HUBB,Hubbell Inc Common Stock,Technology,22106178644.0,418.4,NYSE,420.42999267578125
 HUM,Humana Inc. Common Stock,Health Care,51037876088.0,424.95,NYSE,425.8900146484375
 HWM,Howmet Aerospace Inc. Common Stock,Industrials,88252792546.0,221.93,NYSE,234.94000244140625
 HZN,Bright Horizon Energy Corporation Common Stock,Utilities,10548318629.0,77.15,NYSE,75.87000274658203
@@ -618,7 +618,7 @@ KGC,Kinross Gold Corporation Common Stock,Basic Materials,22356145000.0,18.97,NY
 KHC,The Kraft Heinz Company Common Stock,Consumer Staples,29601642795.0,25.005,NYSE,23.309999465942383
 KIM,Kimco Realty Corporation (HC) Common Stock,Real Estate,16608936723.0,24.995,NYSE,24.329999923706055
 KKR,KKR & Co. Inc. Common Stock,Finance,78490436201.0,87.98,NYSE,85.97000122070312
-KKRS,KKR Group Finance Co. IX LLC 4.625% Subordinated Notes due 2061,Finance,13337486033.0,14.95,NYSE,14.260000228881836
+KKRS,KKR Group Finance Co. IX LLC 4.625% Subordinated Notes due 2061,Finance,13337486033.0,14.95,NYSE,14.289999961853027
 KLAR,Klarna Group plc Ordinary Shares,Finance,10415312805.0,14.76,NYSE,14.930000305175781
 KMI,Kinder Morgan Inc. Common Stock,Utilities,71353718785.0,32.03,NYSE,30.920000076293945
 KO,Coca-Cola Company (The) Common Stock,Consumer Staples,409412045222.0,95.17,NYSE,93.13999938964844
@@ -739,7 +739,7 @@ PNR,Pentair plc. Ordinary Share,Industrials,10890045859.0,68.21,NYSE,64.77999877
 PNW,Pinnacle West Capital Corporation Common Stock,Utilities,12066186163.0,99.555,NYSE,98.70999908447266
 PPG,PPG Industries Inc. Common Stock,Consumer Discretionary,26105962000.0,118.18,NYSE,113.19999694824219
 PPL,PPL Corporation Common Stock,Utilities,25390184137.0,33.73,NYSE,32.43000030517578
-PPLC,PPL Corporation Corporate Units,Utilities,33896234560.0,45.03,NYSE,44.209999084472656
+PPLC,PPL Corporation Corporate Units,Utilities,33896234560.0,45.03,NYSE,44.25
 PR,Permian Resources Corporation Class A Common Stock,Energy,17680339822.0,21.08,NYSE,19.1200008392334
 PRU,Prudential Financial Inc. Common Stock,Finance,37417870000.0,109.09,NYSE,104.06999969482422
 PS,Pershing Square Inc. Common Stock,Finance,12592000000.0,31.48,NYSE,31.020000457763672
@@ -790,7 +790,7 @@ SCHW,Charles Schwab Corporation (The) Common Stock,Finance,159569412327.0,92.45,
 SCI,Service Corporation International Common Stock,Consumer Discretionary,10038795891.0,73.865,NYSE,72.54000091552734
 SE,Sea Limited American Depositary Shares each representing one Class A Ordinary Share,Consumer Discretionary,42567674279.0,69.5,NYSE,71.19000244140625
 SGI,Somnigroup International Inc. Common Stock,Consumer Discretionary,14145404511.0,61.435,NYSE,57.630001068115234
-SHEL,Shell PLC American Depositary Shares (each representing two (2) Ordinary Shares),Energy,276624000000.0,97.92,NYSE,89.87999725341797
+SHEL,Shell PLC American Depositary Shares (each representing two (2) Ordinary Shares),Energy,276624000000.0,97.92,NYSE,89.38999938964844
 SHG,Shinhan Financial Group Co Ltd American Depositary Shares,Finance,31136287102.0,66.325,NYSE,60.189998626708984
 SHW,Sherwin-Williams Company (The) Common Stock,Consumer Discretionary,83270576657.0,344.68,NYSE,334.95001220703125
 SJM,The J.M. Smucker Company Common Stock,Consumer Staples,14128273467.0,132.1,NYSE,124.33999633789062
@@ -806,18 +806,18 @@ SNN,Smith & Nephew SNATS Inc. Common Stock,Health Care,12770611202.0,30.5,NYSE,3
 SNOW,Snowflake Inc. Common Stock,Technology,99522280000.0,279.4,NYSE,280.8399963378906
 SNX,TD SYNNEX Corporation Common Stock,Technology,18054448514.0,226.31,NYSE,232.69000244140625
 SO,Southern Company (The) Common Stock,Utilities,109382323675.0,93.95,NYSE,90.73999786376953
-SOJC,Southern Company (The) Series 2017B 5.25% Junior Subordinated Notes due December 1 2077,Utilities,19580843845.0,17.8,NYSE,17.770000457763672
-SOJD,Southern Company (The) Series 2020A 4.95% Junior Subordinated Notes due January 30 2080,Utilities,18458795489.0,16.78,NYSE,16.799999237060547
-SOJE,Southern Company (The) Series 2020C 4.20% Junior Subordinated Notes due October 15 2060,Utilities,16473214342.0,15.05,NYSE,15.079999923706055
+SOJC,Southern Company (The) Series 2017B 5.25% Junior Subordinated Notes due December 1 2077,Utilities,19580843845.0,17.8,NYSE,17.709999084472656
+SOJD,Southern Company (The) Series 2020A 4.95% Junior Subordinated Notes due January 30 2080,Utilities,18458795489.0,16.78,NYSE,16.709999084472656
+SOJE,Southern Company (The) Series 2020C 4.20% Junior Subordinated Notes due October 15 2060,Utilities,16473214342.0,15.05,NYSE,15.149999618530273
 SOLV,Solventum Corporation Common Stock,Health Care,14292052007.0,84.2,NYSE,86.86000061035156
-SOMN,Southern Company (The) 2025 Series A Corporate Units,Utilities,57002219980.0,48.96,NYSE,47.040000915527344
+SOMN,Southern Company (The) 2025 Series A Corporate Units,Utilities,57002219980.0,48.96,NYSE,47.349998474121094
 SONY,Sony Group Corporation American Depositary Shares,Consumer Staples,149464932244.0,25.35,NYSE,24.639999389648438
 SPG,Simon Property Group Inc. Common Stock,Real Estate,72929862920.0,226.16,NYSE,218.7899932861328
 SPGI,S&P Global Inc. Common Stock,Finance,133575773500.0,460.765,NYSE,448.2200012207031
 SPOT,Spotify Technology S.A. Ordinary Shares,Consumer Discretionary,133991405607.0,635.81,NYSE,612.5
 SQM,Sociedad Quimica y Minera S.A. Common Stock,Industrials,13593503283.0,47.59,NYSE,48.06999969482422
 SRE,DBA Sempra Common Stock,Utilities,51596953338.0,78.88,NYSE,77.37999725341797
-SREA,DBA Sempra 5.750% Junior Subordinated Notes due 2079,Utilities,11235173552.0,17.745,NYSE,17.850000381469727
+SREA,DBA Sempra 5.750% Junior Subordinated Notes due 2079,Utilities,11235173552.0,17.745,NYSE,17.8799991607666
 STE,STERIS plc (Ireland) Ordinary Shares,Health Care,24184017796.0,249.045,NYSE,249.8699951171875
 STM,STMicroelectronics N.V. Common Stock,Technology,35341828110.0,39.625,NYSE,43.84000015258789
 STT,State Street Corporation Common Stock,Finance,42327181150.0,155.57,NYSE,150.6699981689453
@@ -931,30 +931,30 @@ YUMC,Yum China Holdings Inc. Common Stock,Consumer Discretionary,17419039960.0,5
 ZBH,Zimmer Biomet Holdings Inc. Common Stock,Health Care,19789332799.0,104.565,NYSE,104.1500015258789
 ZTO,ZTO Express (Cayman) Inc. American Depositary Shares each representing one Class A ordinary share.,Industrials,16133269022.0,20.955,NYSE,20.510000228881836
 ZTS,Zoetis Inc. Class A Common Stock,Health Care,33254741893.0,81.8445,NYSE,76.37000274658203
-ESLT.TA,Elbit Systems,Industrials,,,TASE,814.2294311523438
-ICL.TA,ICL Group,Basic Materials,,,TASE,4.471031188964844
-NVMI.TA,Nova,Technology,,,TASE,303.2923278808594
-CAMT.TA,Camtek,Technology,,,TASE,85.05288696289062
-NICE.TA,NICE,Technology,,,TASE,85.17093658447266
-TEVA.TA,Teva Pharmaceutical,Health Care,,,TASE,38.95552062988281
-ELAL.TA,El Al Israel Airlines,Industrials,,,TASE,6.525049686431885
-AZRG.TA,Azrieli Group,Real Estate,,,TASE,102.22872924804688
-FIBI.TA,First International Bank,Finance,,,TASE,61.4434814453125
-LUMI.TA,Bank Leumi,Finance,,,TASE,21.859359741210938
-POLI.TA,Bank Hapoalim,Finance,,,TASE,21.70884895324707
-DSCT.TA,Israel Discount Bank,Finance,,,TASE,9.01584243774414
-MZTF.TA,Mizrahi Tefahot Bank,Finance,,,TASE,62.44688034057617
-BEZQ.TA,Bezeq,Telecommunications,,,TASE,2.206299066543579
-PHOE.TA,Phoenix Holdings,Finance,,,TASE,52.47190475463867
-HARL.TA,Harel Insurance,Finance,,,TASE,55.068939208984375
-MMHD.TA,Menora Mivtachim,Finance,,,TASE,157.7993621826172
-MLSR.TA,Melisron,Real Estate,,,TASE,126.575927734375
-BIG.TA,Big Shopping Centers,Real Estate,,,TASE,216.02606201171875
-AMOT.TA,Amot Investments,Real Estate,,,TASE,5.740036964416504
-NVPT.TA,Navitas Petroleum,Energy,,,TASE,33.672916412353516
-NWMD.TA,NewMed Energy,Energy,,,TASE,5.02880334854126
-SPEN.TA,Shapir Engineering,Industrials,,,TASE,12.327061653137207
-ILCO.TA,Israel Corporation,Basic Materials,,,TASE,24.89316749572754
-ORA.TA,Ormat Technologies,Utilities,,,TASE,84.4921646118164
-STRS.TA,Strauss Group,Consumer Staples,,,TASE,34.02705764770508
-SAE.TA,Shufersal,Consumer Staples,,,TASE,8.697114944458008
+ESLT.TA,Elbit Systems,Industrials,,,TASE,812.4052734375
+ICL.TA,ICL Group,Basic Materials,,,TASE,4.428347110748291
+NVMI.TA,Nova,Technology,,,TASE,304.51904296875
+CAMT.TA,Camtek,Technology,,,TASE,84.25381469726562
+NICE.TA,NICE,Technology,,,TASE,85.14007568359375
+TEVA.TA,Teva Pharmaceutical,Health Care,,,TASE,39.14316177368164
+ELAL.TA,El Al Israel Airlines,Industrials,,,TASE,6.372211456298828
+AZRG.TA,Azrieli Group,Real Estate,,,TASE,101.00413513183594
+FIBI.TA,First International Bank,Finance,,,TASE,61.44738006591797
+LUMI.TA,Bank Leumi,Finance,,,TASE,21.846317291259766
+POLI.TA,Bank Hapoalim,Finance,,,TASE,21.607027053833008
+DSCT.TA,Israel Discount Bank,Finance,,,TASE,9.128480911254883
+MZTF.TA,Mizrahi Tefahot Bank,Finance,,,TASE,62.776771545410156
+BEZQ.TA,Bezeq,Telecommunications,,,TASE,2.2085607051849365
+PHOE.TA,Phoenix Holdings,Finance,,,TASE,52.90974044799805
+HARL.TA,Harel Insurance,Finance,,,TASE,55.509437561035156
+MMHD.TA,Menora Mivtachim,Finance,,,TASE,158.55197143554688
+MLSR.TA,Melisron,Real Estate,,,TASE,125.31720733642578
+BIG.TA,Big Shopping Centers,Real Estate,,,TASE,215.03628540039062
+AMOT.TA,Amot Investments,Real Estate,,,TASE,5.728195667266846
+NVPT.TA,Navitas Petroleum,Energy,,,TASE,33.530181884765625
+NWMD.TA,NewMed Energy,Energy,,,TASE,4.963057518005371
+SPEN.TA,Shapir Engineering,Industrials,,,TASE,12.336743354797363
+ILCO.TA,Israel Corporation,Basic Materials,,,TASE,24.605541229248047
+ORA.TA,Ormat Technologies,Utilities,,,TASE,84.46060943603516
+STRS.TA,Strauss Group,Consumer Staples,,,TASE,34.12102127075195
+SAE.TA,Shufersal,Consumer Staples,,,TASE,8.638083457946777
