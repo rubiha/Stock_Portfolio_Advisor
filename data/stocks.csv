@@ -11,7 +11,7 @@ A,Agilent Technologies,Health Care,,,S&P 500,186.86000061035156
 APD,Air Products,Materials,,,S&P 500,291.0899963378906
 ABNB,Airbnb,Consumer Discretionary,,,S&P 500,185.17999267578125
 AKAM,Akamai Technologies,Information Technology,,,S&P 500,119.33999633789062
-ALB,Albemarle Corporation,Materials,,,S&P 500,78.61000061035156
+ALB,Albemarle Corporation,Materials,,,S&P 500,84.23999786376953
 ARE,Alexandria Real Estate Equities,Real Estate,,,S&P 500,39.380001068115234
 ALGN,Align Technology,Health Care,,,S&P 500,145.5500030517578
 ALLE,Allegion,Industrials,,,S&P 500,180.44000244140625
@@ -75,7 +75,7 @@ BR,Broadridge Financial Solutions,Industrials,,,S&P 500,192.25999450683594
 BRO,Brown & Brown,Financials,,,S&P 500,72.80999755859375
 BF-B,Brown–Forman,Consumer Staples,,,S&P 500,27.280000686645508
 BG,Bunge Global,Consumer Staples,,,S&P 500,87.5
-BXP,"BXP, Inc.",Real Estate,,,S&P 500,63.02000045776367
+BXP,"BXP, Inc.",Real Estate,,,S&P 500,62.9900016784668
 CHRW,C.H. Robinson,Industrials,,,S&P 500,144.14999389648438
 CDNS,Cadence Design Systems,Information Technology,,,S&P 500,322.4100036621094
 CPT,Camden Property Trust,Real Estate,,,S&P 500,97.7300033569336
@@ -137,7 +137,7 @@ DHR,Danaher Corporation,Health Care,,,S&P 500,238.5
 DRI,Darden Restaurants,Consumer Discretionary,,,S&P 500,241.8000030517578
 DDOG,Datadog,Information Technology,,,S&P 500,204.13999938964844
 DVA,DaVita,Health Care,,,S&P 500,161.6199951171875
-DECK,Deckers Brands,Consumer Discretionary,,,S&P 500,75.66000366210938
+DECK,Deckers Brands,Consumer Discretionary,,,S&P 500,75.68000030517578
 DE,Deere & Company,Industrials,,,S&P 500,627.0399780273438
 DELL,Dell Technologies,Information Technology,,,S&P 500,355.67999267578125
 DAL,Delta Air Lines,Industrials,,,S&P 500,82.20999908447266
@@ -236,7 +236,7 @@ HRL,Hormel Foods,Consumer Staples,,,S&P 500,18.40999984741211
 HST,Host Hotels & Resorts,Real Estate,,,S&P 500,23.850000381469727
 HWM,Howmet Aerospace,Industrials,,,S&P 500,246.50999450683594
 HPQ,HP Inc.,Information Technology,,,S&P 500,31.09000015258789
-HUBB,Hubbell Incorporated,Industrials,,,S&P 500,440.1099853515625
+HUBB,Hubbell Incorporated,Industrials,,,S&P 500,432.30999755859375
 HUM,Humana,Health Care,,,S&P 500,439.9100036621094
 HBAN,Huntington Bancshares,Financials,,,S&P 500,13.34000015258789
 HII,Huntington Ingalls Industries,Industrials,,,S&P 500,317.9800109863281
@@ -289,7 +289,7 @@ LYV,Live Nation Entertainment,Communication Services,,,S&P 500,190.8500061035156
 LMT,Lockheed Martin,Industrials,,,S&P 500,609.8099975585938
 L,Loews Corporation,Financials,,,S&P 500,103.91999816894531
 LOW,Lowe's,Consumer Discretionary,,,S&P 500,215.67999267578125
-LULU,Lululemon Athletica,Consumer Discretionary,,,S&P 500,95.68000030517578
+LULU,Lululemon Athletica,Consumer Discretionary,,,S&P 500,89.94000244140625
 LITE,Lumentum,Information Technology,,,S&P 500,688.780029296875
 LYB,LyondellBasell,Materials,,,S&P 500,47.29999923706055
 MTB,M&T Bank,Financials,,,S&P 500,188.0500030517578
@@ -502,30 +502,30 @@ YUM,Yum! Brands,Consumer Discretionary,,,S&P 500,162.0500030517578
 ZBRA,Zebra Technologies,Information Technology,,,S&P 500,327.5299987792969
 ZBH,Zimmer Biomet,Health Care,,,S&P 500,102.87999725341797
 ZTS,Zoetis,Health Care,,,S&P 500,81.68000030517578
-ESLT.TA,Elbit Systems,Industrials,,,TASE,818.8080444335938
-ICL.TA,ICL Group,Basic Materials,,,TASE,4.475246429443359
-NVMI.TA,Nova,Technology,,,TASE,319.0001220703125
-CAMT.TA,Camtek,Technology,,,TASE,93.58698272705078
-NICE.TA,NICE,Technology,,,TASE,88.81458282470703
-TEVA.TA,Teva Pharmaceutical,Health Care,,,TASE,39.16966247558594
-ELAL.TA,El Al Israel Airlines,Industrials,,,TASE,6.387206077575684
-AZRG.TA,Azrieli Group,Real Estate,,,TASE,102.80160522460938
-FIBI.TA,First International Bank,Finance,,,TASE,62.73149108886719
-LUMI.TA,Bank Leumi,Finance,,,TASE,21.895992279052734
-POLI.TA,Bank Hapoalim,Finance,,,TASE,21.85396957397461
-DSCT.TA,Israel Discount Bank,Finance,,,TASE,9.16960334777832
-MZTF.TA,Mizrahi Tefahot Bank,Finance,,,TASE,63.5719108581543
-BEZQ.TA,Bezeq,Telecommunications,,,TASE,2.2403247356414795
-PHOE.TA,Phoenix Holdings,Finance,,,TASE,52.5263671875
-HARL.TA,Harel Insurance,Finance,,,TASE,55.737979888916016
-MMHD.TA,Menora Mivtachim,Finance,,,TASE,159.92027282714844
-MLSR.TA,Melisron,Real Estate,,,TASE,127.95423126220703
-BIG.TA,Big Shopping Centers,Real Estate,,,TASE,230.48570251464844
-AMOT.TA,Amot Investments,Real Estate,,,TASE,5.852938175201416
-NVPT.TA,Navitas Petroleum,Energy,,,TASE,34.967552185058594
-NWMD.TA,NewMed Energy,Energy,,,TASE,5.054537296295166
-SPEN.TA,Shapir Engineering,Industrials,,,TASE,12.537293434143066
-ILCO.TA,Israel Corporation,Basic Materials,,,TASE,24.789443969726562
-ORA.TA,Ormat Technologies,Utilities,,,TASE,88.60447692871094
-STRS.TA,Strauss Group,Consumer Staples,,,TASE,34.51732635498047
-SAE.TA,Shufersal,Consumer Staples,,,TASE,8.90246868133545
+ESLT.TA,Elbit Systems,Industrials,,,TASE,852.2427368164062
+ICL.TA,ICL Group,Basic Materials,,,TASE,4.462981700897217
+NVMI.TA,Nova,Technology,,,TASE,312.98089599609375
+CAMT.TA,Camtek,Technology,,,TASE,88.83802795410156
+NICE.TA,NICE,Technology,,,TASE,89.89203643798828
+TEVA.TA,Teva Pharmaceutical,Health Care,,,TASE,40.02228546142578
+ELAL.TA,El Al Israel Airlines,Industrials,,,TASE,6.411395072937012
+AZRG.TA,Azrieli Group,Real Estate,,,TASE,100.07076263427734
+FIBI.TA,First International Bank,Finance,,,TASE,62.066158294677734
+LUMI.TA,Bank Leumi,Finance,,,TASE,21.866199493408203
+POLI.TA,Bank Hapoalim,Finance,,,TASE,21.84210777282715
+DSCT.TA,Israel Discount Bank,Finance,,,TASE,9.0946044921875
+MZTF.TA,Mizrahi Tefahot Bank,Finance,,,TASE,62.15650177001953
+BEZQ.TA,Bezeq,Telecommunications,,,TASE,2.258593797683716
+PHOE.TA,Phoenix Holdings,Finance,,,TASE,52.068119049072266
+HARL.TA,Harel Insurance,Finance,,,TASE,55.200035095214844
+MMHD.TA,Menora Mivtachim,Finance,,,TASE,157.55950927734375
+MLSR.TA,Melisron,Real Estate,,,TASE,124.73461151123047
+BIG.TA,Big Shopping Centers,Real Estate,,,TASE,233.71929931640625
+AMOT.TA,Amot Investments,Real Estate,,,TASE,5.643473148345947
+NVPT.TA,Navitas Petroleum,Energy,,,TASE,35.29429244995117
+NWMD.TA,NewMed Energy,Energy,,,TASE,5.056238651275635
+SPEN.TA,Shapir Engineering,Industrials,,,TASE,12.184361457824707
+ILCO.TA,Israel Corporation,Basic Materials,,,TASE,24.624696731567383
+ORA.TA,Ormat Technologies,Utilities,,,TASE,90.55455780029297
+STRS.TA,Strauss Group,Consumer Staples,,,TASE,34.45108413696289
+SAE.TA,Shufersal,Consumer Staples,,,TASE,8.679023742675781
