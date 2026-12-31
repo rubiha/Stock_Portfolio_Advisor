@@ -1,531 +1,531 @@
 Ticker,name,sector,cap,price,market,last_price_usd
-MMM,3M,Industrials,,,S&P 500,190.66000366210938
-AOS,A. O. Smith,Industrials,,,S&P 500,61.720001220703125
-ABT,Abbott Laboratories,Health Care,,,S&P 500,106.9800033569336
-ABBV,AbbVie,Health Care,,,S&P 500,295.0400085449219
-ACN,Accenture,Information Technology,,,S&P 500,230.7100067138672
-ADBE,Adobe Inc.,Information Technology,,,S&P 500,205.00999450683594
-AMD,Advanced Micro Devices,Information Technology,,,S&P 500,476.95001220703125
-AFL,Aflac,Financials,,,S&P 500,117.29000091552734
-A,Agilent Technologies,Health Care,,,S&P 500,185.1300048828125
-APD,Air Products,Materials,,,S&P 500,297.07000732421875
-ABNB,Airbnb,Consumer Discretionary,,,S&P 500,182.1199951171875
-AKAM,Akamai Technologies,Information Technology,,,S&P 500,122.0
-ALB,Albemarle Corporation,Materials,,,S&P 500,81.61000061035156
-ALGN,Align Technology,Health Care,,,S&P 500,146.17999267578125
-ALLE,Allegion,Industrials,,,S&P 500,183.60000610351562
-LNT,Alliant Energy,Utilities,,,S&P 500,70.97000122070312
-ALL,Allstate,Financials,,,S&P 500,264.739990234375
-GOOGL,Alphabet Inc. (Class A),Communication Services,,,S&P 500,285.54998779296875
-GOOG,Alphabet Inc. (Class C),Communication Services,,,S&P 500,281.75
-MO,Altria,Consumer Staples,,,S&P 500,77.77999877929688
-AMZN,Amazon,Consumer Discretionary,,,S&P 500,273.989990234375
-AMCR,Amcor,Materials,,,S&P 500,41.2599983215332
-AEE,Ameren,Utilities,,,S&P 500,109.27999877929688
-AEP,American Electric Power,Utilities,,,S&P 500,126.41000366210938
-AXP,American Express,Financials,,,S&P 500,305.8599853515625
-AIG,American International Group,Financials,,,S&P 500,77.62000274658203
-AMT,American Tower,Real Estate,,,S&P 500,200.88999938964844
-AWK,American Water Works,Utilities,,,S&P 500,153.97000122070312
-AMP,Ameriprise Financial,Financials,,,S&P 500,479.4800109863281
-AME,Ametek,Industrials,,,S&P 500,241.57000732421875
-AMGN,Amgen,Health Care,,,S&P 500,476.5899963378906
-APH,Amphenol,Information Technology,,,S&P 500,78.37999725341797
-ADI,Analog Devices,Information Technology,,,S&P 500,358.6400146484375
-AON,Aon plc,Financials,,,S&P 500,331.04998779296875
-APA,APA Corporation,Energy,,,S&P 500,43.11000061035156
-APO,Apollo Global Management,Financials,,,S&P 500,116.76000213623047
-AAPL,Apple Inc.,Information Technology,,,S&P 500,343.3999938964844
-AMAT,Applied Materials,Information Technology,,,S&P 500,298.0400085449219
-APP,AppLovin,Communication Services,,,S&P 500,493.94000244140625
-APTV,Aptiv,Consumer Discretionary,,,S&P 500,37.380001068115234
-ACGL,Arch Capital Group,Financials,,,S&P 500,103.58000183105469
-ADM,Archer Daniels Midland,Consumer Staples,,,S&P 500,62.56999969482422
-ARES,Ares Management,Financials,,,S&P 500,131.13999938964844
-ANET,Arista Networks,Information Technology,,,S&P 500,232.72000122070312
-AJG,Arthur J. Gallagher & Co.,Financials,,,S&P 500,288.3599853515625
-AIZ,Assurant,Financials,,,S&P 500,306.0899963378906
-T,AT&T,Communication Services,,,S&P 500,24.40999984741211
-ATO,Atmos Energy,Utilities,,,S&P 500,166.4199981689453
-ADSK,Autodesk,Information Technology,,,S&P 500,220.17999267578125
-ADP,Automatic Data Processing,Industrials,,,S&P 500,321.3599853515625
-AZO,AutoZone,Consumer Discretionary,,,S&P 500,3081.8798828125
-AVY,Avery Dennison,Materials,,,S&P 500,176.58999633789062
-AXON,Axon Enterprise,Industrials,,,S&P 500,429.6300048828125
-BKR,Baker Hughes,Energy,,,S&P 500,49.13999938964844
-BALL,Ball Corporation,Materials,,,S&P 500,65.7699966430664
-BAC,Bank of America,Financials,,,S&P 500,47.189998626708984
-BAX,Baxter International,Health Care,,,S&P 500,25.889999389648438
-BDX,Becton Dickinson,Health Care,,,S&P 500,214.38999938964844
-BRK-B,Berkshire Hathaway,Financials,,,S&P 500,590.8800048828125
-BBY,Best Buy,Consumer Discretionary,,,S&P 500,95.12000274658203
-BIIB,Biogen,Health Care,,,S&P 500,305.8699951171875
-BLK,BlackRock,Financials,,,S&P 500,1138.93994140625
-BX,Blackstone Inc.,Financials,,,S&P 500,115.26000213623047
-XYZ,"Block, Inc.",Financials,,,S&P 500,72.63999938964844
-BE,Bloom Energy,Industrials,,,S&P 500,208.50999450683594
-BNY,BNY Mellon,Financials,,,S&P 500,141.83999633789062
-BA,Boeing,Industrials,,,S&P 500,160.8699951171875
-BKNG,Booking Holdings,Consumer Discretionary,,,S&P 500,149.19000244140625
-BSX,Boston Scientific,Health Care,,,S&P 500,46.0099983215332
-BMY,Bristol Myers Squibb,Health Care,,,S&P 500,56.40999984741211
-AVGO,Broadcom,Information Technology,,,S&P 500,397.9800109863281
-BR,Broadridge Financial Solutions,Industrials,,,S&P 500,198.05999755859375
-BRO,Brown & Brown,Financials,,,S&P 500,74.2300033569336
-BF-B,Brown–Forman,Consumer Staples,,,S&P 500,27.520000457763672
-BG,Bunge Global,Consumer Staples,,,S&P 500,88.30999755859375
-BXP,"BXP, Inc.",Real Estate,,,S&P 500,63.56999969482422
-CHRW,C.H. Robinson,Industrials,,,S&P 500,146.4600067138672
-CDNS,Cadence Design Systems,Information Technology,,,S&P 500,279.0199890136719
-CPT,Camden Property Trust,Real Estate,,,S&P 500,100.91999816894531
-COF,Capital One,Financials,,,S&P 500,169.5800018310547
-CAH,Cardinal Health,Health Care,,,S&P 500,282.1000061035156
-CCL,Carnival Corporation,Consumer Discretionary,,,S&P 500,29.850000381469727
-CARR,Carrier Global,Industrials,,,S&P 500,50.529998779296875
-CVNA,Carvana,Consumer Discretionary,,,S&P 500,79.76000213623047
-CASY,Casey's,Consumer Staples,,,S&P 500,777.7100219726562
-CAT,Caterpillar Inc.,Industrials,,,S&P 500,584.0
-CBOE,Cboe Global Markets,Financials,,,S&P 500,379.8699951171875
-CBRE,CBRE Group,Real Estate,,,S&P 500,139.55999755859375
-CDW,CDW Corporation,Information Technology,,,S&P 500,188.5
-COR,Cencora,Health Care,,,S&P 500,366.760009765625
-CNC,Centene Corporation,Health Care,,,S&P 500,65.18000030517578
-CNP,CenterPoint Energy,Utilities,,,S&P 500,40.689998626708984
-CF,CF Industries,Materials,,,S&P 500,112.5999984741211
-CRL,Charles River Laboratories,Health Care,,,S&P 500,361.5799865722656
-SCHW,Charles Schwab Corporation,Financials,,,S&P 500,94.91999816894531
-CHTR,Charter Communications,Communication Services,,,S&P 500,182.9499969482422
-LNG,Cheniere Energy,Energy,,,S&P 500,318.1199951171875
-CVX,Chevron Corporation,Energy,,,S&P 500,215.1300048828125
-CMG,Chipotle Mexican Grill,Consumer Discretionary,,,S&P 500,37.2599983215332
-CB,Chubb Limited,Financials,,,S&P 500,365.1000061035156
-CHD,Church & Dwight,Consumer Staples,,,S&P 500,108.98999786376953
-CIEN,Ciena,Information Technology,,,S&P 500,264.989990234375
-CI,Cigna,Health Care,,,S&P 500,266.3999938964844
-CINF,Cincinnati Financial,Financials,,,S&P 500,181.1699981689453
-CTAS,Cintas,Industrials,,,S&P 500,231.82000732421875
-CSCO,Cisco,Information Technology,,,S&P 500,134.9499969482422
-C,Citigroup,Financials,,,S&P 500,111.68000030517578
-CFG,Citizens Financial Group,Financials,,,S&P 500,55.75
-CLX,Clorox,Consumer Staples,,,S&P 500,104.23999786376953
-CME,CME Group,Financials,,,S&P 500,323.6600036621094
-CMS,CMS Energy,Utilities,,,S&P 500,70.69000244140625
-KO,Coca-Cola Company (The),Consumer Staples,,,S&P 500,94.69999694824219
-CTSH,Cognizant,Information Technology,,,S&P 500,61.40999984741211
-COHR,Coherent Corp.,Information Technology,,,S&P 500,248.1999969482422
-COIN,Coinbase,Financials,,,S&P 500,96.4000015258789
-CL,Colgate-Palmolive,Consumer Staples,,,S&P 500,95.80000305175781
-CMCSA,Comcast,Communication Services,,,S&P 500,27.510000228881836
-FIX,Comfort Systems USA,Industrials,,,S&P 500,1183.7099609375
-COP,ConocoPhillips,Energy,,,S&P 500,139.55999755859375
-ED,Consolidated Edison,Utilities,,,S&P 500,117.87999725341797
-STZ,Constellation Brands,Consumer Staples,,,S&P 500,131.94000244140625
-CEG,Constellation Energy,Utilities,,,S&P 500,278.82000732421875
-COO,Cooper Companies (The),Health Care,,,S&P 500,58.060001373291016
-CPRT,Copart,Industrials,,,S&P 500,34.09000015258789
-GLW,Corning Inc.,Information Technology,,,S&P 500,105.91000366210938
-CPAY,Corpay,Financials,,,S&P 500,468.92999267578125
-CSGP,CoStar Group,Real Estate,,,S&P 500,31.889999389648438
-COST,Costco,Consumer Staples,,,S&P 500,1056.8299560546875
-CRH,CRH plc,Materials,,,S&P 500,88.06999969482422
-CRWD,CrowdStrike,Information Technology,,,S&P 500,263.1300048828125
-CCI,Crown Castle,Real Estate,,,S&P 500,90.9800033569336
-CSX,CSX Corporation,Industrials,,,S&P 500,50.130001068115234
-CMI,Cummins,Industrials,,,S&P 500,453.6300048828125
-CVS,CVS Health,Health Care,,,S&P 500,80.38999938964844
-DHR,Danaher Corporation,Health Care,,,S&P 500,239.67999267578125
-DRI,Darden Restaurants,Consumer Discretionary,,,S&P 500,247.3800048828125
-DDOG,Datadog,Information Technology,,,S&P 500,195.0399932861328
-DVA,DaVita,Health Care,,,S&P 500,162.80999755859375
-DECK,Deckers Brands,Consumer Discretionary,,,S&P 500,74.19000244140625
-DE,Deere & Company,Industrials,,,S&P 500,636.1099853515625
-DELL,Dell Technologies,Information Technology,,,S&P 500,357.17999267578125
-DAL,Delta Air Lines,Industrials,,,S&P 500,83.13999938964844
-DVN,Devon Energy,Energy,,,S&P 500,44.119998931884766
-DXCM,Dexcom,Health Care,,,S&P 500,82.12999725341797
-FANG,Diamondback Energy,Energy,,,S&P 500,176.64999389648438
-DLR,Digital Realty,Real Estate,,,S&P 500,171.58999633789062
-DG,Dollar General,Consumer Staples,,,S&P 500,143.97000122070312
-DLTR,Dollar Tree,Consumer Staples,,,S&P 500,151.13999938964844
-D,Dominion Energy,Utilities,,,S&P 500,67.06999969482422
-DPZ,Domino's,Consumer Discretionary,,,S&P 500,382.0199890136719
-DASH,DoorDash,Consumer Discretionary,,,S&P 500,174.4199981689453
-DOV,Dover Corporation,Industrials,,,S&P 500,196.9499969482422
-DOW,Dow Inc.,Materials,,,S&P 500,26.920000076293945
-DHI,D. R. Horton,Consumer Discretionary,,,S&P 500,130.47999572753906
-DTE,DTE Energy,Utilities,,,S&P 500,137.17999267578125
-DUK,Duke Energy,Utilities,,,S&P 500,128.91000366210938
-DD,DuPont,Industrials,,,S&P 500,153.1199951171875
-ETN,Eaton Corporation,Industrials,,,S&P 500,333.1600036621094
-EBAY,eBay Inc.,Consumer Discretionary,,,S&P 500,98.86000061035156
-ECHO,EchoStar,Communication Services,,,S&P 500,101.7699966430664
-ECL,Ecolab,Materials,,,S&P 500,306.7099914550781
-EIX,Edison International,Utilities,,,S&P 500,64.91999816894531
-EW,Edwards Lifesciences,Health Care,,,S&P 500,105.30000305175781
-ELV,Elevance Health,Health Care,,,S&P 500,394.9200134277344
-EME,Emcor,Industrials,,,S&P 500,688.1300048828125
-EMR,Emerson Electric,Industrials,,,S&P 500,164.9499969482422
-ETR,Entergy,Utilities,,,S&P 500,106.7699966430664
-EOG,EOG Resources,Energy,,,S&P 500,150.44000244140625
-EQT,EQT Corporation,Energy,,,S&P 500,47.68000030517578
-EFX,Equifax,Industrials,,,S&P 500,172.72000122070312
-EQIX,Equinix,Real Estate,,,S&P 500,1072.010009765625
-ERIE,Erie Indemnity,Financials,,,S&P 500,254.8000030517578
-ESS,Essex Property Trust,Real Estate,,,S&P 500,279.6600036621094
-EL,Estée Lauder Companies (The),Consumer Staples,,,S&P 500,102.36000061035156
-EG,Everest Group,Financials,,,S&P 500,406.8299865722656
-EVRG,Evergy,Utilities,,,S&P 500,84.37000274658203
-P,Everpure,Information Technology,,,S&P 500,135.63999938964844
-ES,Eversource Energy,Utilities,,,S&P 500,70.27999877929688
-EXC,Exelon,Utilities,,,S&P 500,44.13999938964844
-EXE,Expand Energy,Energy,,,S&P 500,84.12000274658203
-EXPE,Expedia Group,Consumer Discretionary,,,S&P 500,232.52999877929688
-EXPD,Expeditors International,Industrials,,,S&P 500,204.52000427246094
-EXR,Extra Space Storage,Real Estate,,,S&P 500,158.97999572753906
-XOM,ExxonMobil,Energy,,,S&P 500,162.83999633789062
-FFIV,"F5, Inc.",Information Technology,,,S&P 500,456.9700012207031
-FDS,FactSet,Financials,,,S&P 500,309.9599914550781
-FICO,Fair Isaac,Information Technology,,,S&P 500,629.719970703125
-FAST,Fastenal,Industrials,,,S&P 500,52.400001525878906
-FRT,Federal Realty Investment Trust,Real Estate,,,S&P 500,110.69000244140625
-FDX,FedEx,Industrials,,,S&P 500,315.19000244140625
-FDXF,FedEx Freight,Industrials,,,S&P 500,122.95999908447266
-FERG,Ferguson Enterprises,Industrials,,,S&P 500,241.8000030517578
-FIS,Fidelity National Information Services,Financials,,,S&P 500,24.950000762939453
-FITB,Fifth Third Bancorp,Financials,,,S&P 500,47.060001373291016
-FSLR,First Solar,Information Technology,,,S&P 500,149.60000610351562
-FE,FirstEnergy,Utilities,,,S&P 500,45.939998626708984
-FISV,Fiserv,Financials,,,S&P 500,50.209999084472656
-FLEX,Flex Ltd.,Information Technology,,,S&P 500,87.38999938964844
-F,Ford Motor Company,Consumer Discretionary,,,S&P 500,12.520000457763672
-FTNT,Fortinet,Information Technology,,,S&P 500,208.00999450683594
-FTV,Fortive,Industrials,,,S&P 500,64.97000122070312
-FOXA,Fox Corporation (Class A),Communication Services,,,S&P 500,74.25
-FOX,Fox Corporation (Class B),Communication Services,,,S&P 500,66.26000213623047
-BEN,Franklin Resources,Financials,,,S&P 500,31.489999771118164
-FCX,Freeport-McMoRan,Materials,,,S&P 500,50.77000045776367
-GRMN,Garmin,Consumer Discretionary,,,S&P 500,285.7300109863281
-IT,Gartner,Information Technology,,,S&P 500,176.91000366210938
-GE,GE Aerospace,Industrials,,,S&P 500,354.4700012207031
-GEHC,GE HealthCare,Health Care,,,S&P 500,79.95999908447266
-GEV,GE Vernova,Industrials,,,S&P 500,809.2899780273438
-GEN,Gen Digital,Information Technology,,,S&P 500,33.33000183105469
-GNRC,Generac,Industrials,,,S&P 500,239.05999755859375
-GD,General Dynamics,Industrials,,,S&P 500,380.4700012207031
-GIS,General Mills,Consumer Staples,,,S&P 500,30.979999542236328
-GM,General Motors,Consumer Discretionary,,,S&P 500,90.62000274658203
-GPC,Genuine Parts Company,Consumer Discretionary,,,S&P 500,118.22000122070312
-GILD,Gilead Sciences,Health Care,,,S&P 500,165.88999938964844
-GPN,Global Payments,Financials,,,S&P 500,89.13999938964844
-GL,Globe Life,Financials,,,S&P 500,142.97000122070312
-GDDY,GoDaddy,Information Technology,,,S&P 500,105.37999725341797
-GS,Goldman Sachs,Financials,,,S&P 500,813.6199951171875
-HAL,Halliburton,Energy,,,S&P 500,31.520000457763672
-HIG,Hartford (The),Financials,,,S&P 500,129.55999755859375
-HAS,Hasbro,Consumer Discretionary,,,S&P 500,106.37000274658203
-HCA,HCA Healthcare,Health Care,,,S&P 500,512.3300170898438
-DOC,Healthpeak Properties,Real Estate,,,S&P 500,20.770000457763672
-HSIC,Henry Schein,Health Care,,,S&P 500,85.2300033569336
-HSY,Hershey Company (The),Consumer Staples,,,S&P 500,179.0
-HPE,Hewlett Packard Enterprise,Information Technology,,,S&P 500,49.099998474121094
-HLT,Hilton Worldwide,Consumer Discretionary,,,S&P 500,358.2099914550781
-HD,Home Depot (The),Consumer Discretionary,,,S&P 500,330.3599853515625
-HONA,Honeywell Aerospace,Industrials,,,S&P 500,172.92999267578125
-HON,Honeywell Technologies,Industrials,,,S&P 500,236.17999267578125
-HRL,Hormel Foods,Consumer Staples,,,S&P 500,18.809999465942383
-HST,Host Hotels & Resorts,Real Estate,,,S&P 500,24.450000762939453
-HWM,Howmet Aerospace,Industrials,,,S&P 500,248.1699981689453
-HPQ,HP Inc.,Information Technology,,,S&P 500,32.68000030517578
-HUBB,Hubbell Incorporated,Industrials,,,S&P 500,445.42999267578125
-HUM,Humana,Health Care,,,S&P 500,445.489990234375
-HBAN,Huntington Bancshares,Financials,,,S&P 500,13.4399995803833
-HII,Huntington Ingalls Industries,Industrials,,,S&P 500,323.45001220703125
-IBM,IBM,Information Technology,,,S&P 500,284.510009765625
-IEX,IDEX Corporation,Industrials,,,S&P 500,231.72000122070312
-IDXX,Idexx Laboratories,Health Care,,,S&P 500,729.25
-ITW,Illinois Tool Works,Industrials,,,S&P 500,281.5400085449219
-ILMN,"Illumina, Inc.",Health Care,,,S&P 500,234.5399932861328
-INCY,Incyte,Health Care,,,S&P 500,114.51000213623047
-IR,Ingersoll Rand,Industrials,,,S&P 500,85.05999755859375
-PODD,Insulet Corporation,Health Care,,,S&P 500,139.39999389648438
-INTC,Intel,Information Technology,,,S&P 500,57.5
-IBKR,Interactive Brokers,Financials,,,S&P 500,81.66000366210938
-ICE,Intercontinental Exchange,Financials,,,S&P 500,182.3000030517578
-IFF,International Flavors & Fragrances,Materials,,,S&P 500,79.30999755859375
-IP,International Paper,Materials,,,S&P 500,30.610000610351562
-INTU,Intuit,Information Technology,,,S&P 500,277.8500061035156
-ISRG,Intuitive Surgical,Health Care,,,S&P 500,432.489990234375
-IVZ,Invesco,Financials,,,S&P 500,28.059999465942383
-INVH,Invitation Homes,Real Estate,,,S&P 500,27.530000686645508
-IQV,IQVIA,Health Care,,,S&P 500,276.30999755859375
-IRM,Iron Mountain,Real Estate,,,S&P 500,114.44000244140625
-JBHT,J.B. Hunt,Industrials,,,S&P 500,226.91000366210938
-JBL,Jabil,Information Technology,,,S&P 500,296.0199890136719
-JKHY,Jack Henry & Associates,Financials,,,S&P 500,156.8300018310547
-J,Jacobs Solutions,Industrials,,,S&P 500,145.2899932861328
-JNJ,Johnson & Johnson,Health Care,,,S&P 500,259.79998779296875
-JCI,Johnson Controls,Industrials,,,S&P 500,141.5
-JPM,JPMorgan Chase,Financials,,,S&P 500,311.19000244140625
-KDP,Keurig Dr Pepper,Consumer Staples,,,S&P 500,33.5
-KEY,KeyCorp,Financials,,,S&P 500,18.1200008392334
-KEYS,Keysight Technologies,Information Technology,,,S&P 500,302.3599853515625
-KMB,Kimberly-Clark,Consumer Staples,,,S&P 500,101.47000122070312
-KIM,Kimco Realty,Real Estate,,,S&P 500,25.18000030517578
-KMI,Kinder Morgan,Energy,,,S&P 500,34.099998474121094
-KKR,KKR & Co.,Financials,,,S&P 500,93.26000213623047
-KLAC,KLA Corporation,Information Technology,,,S&P 500,139.42999267578125
-KHC,Kraft Heinz,Consumer Staples,,,S&P 500,24.639999389648438
-KR,Kroger,Consumer Staples,,,S&P 500,68.45999908447266
-LHX,L3Harris,Industrials,,,S&P 500,273.8399963378906
-LH,Labcorp,Health Care,,,S&P 500,384.0400085449219
-LRCX,Lam Research,Information Technology,,,S&P 500,181.22000122070312
-LVS,Las Vegas Sands,Consumer Discretionary,,,S&P 500,36.720001220703125
-LDOS,Leidos,Industrials,,,S&P 500,139.72999572753906
-LEN,Lennar,Consumer Discretionary,,,S&P 500,63.290000915527344
-LII,Lennox International,Industrials,,,S&P 500,353.260009765625
-LLY,Lilly (Eli),Health Care,,,S&P 500,1350.3900146484375
-LIN,Linde plc,Materials,,,S&P 500,511.9599914550781
-LYV,Live Nation Entertainment,Communication Services,,,S&P 500,194.3800048828125
-LMT,Lockheed Martin,Industrials,,,S&P 500,627.3200073242188
-L,Loews Corporation,Financials,,,S&P 500,106.18000030517578
-LOW,Lowe's,Consumer Discretionary,,,S&P 500,220.0
-LULU,Lululemon Athletica,Consumer Discretionary,,,S&P 500,97.77999877929688
-LITE,Lumentum,Information Technology,,,S&P 500,626.9299926757812
-LYB,LyondellBasell,Materials,,,S&P 500,48.40999984741211
-MTB,M&T Bank,Financials,,,S&P 500,191.39999389648438
-MPC,Marathon Petroleum,Energy,,,S&P 500,376.57000732421875
-MAR,Marriott International,Consumer Discretionary,,,S&P 500,408.6700134277344
-MRSH,Marsh McLennan,Financials,,,S&P 500,215.52999877929688
-MLM,Martin Marietta Materials,Materials,,,S&P 500,566.0499877929688
-MRVL,Marvell Technology,Information Technology,,,S&P 500,159.6199951171875
-MAS,Masco,Industrials,,,S&P 500,77.05999755859375
-MA,Mastercard,Financials,,,S&P 500,683.1799926757812
-MKC,McCormick & Company,Consumer Staples,,,S&P 500,47.630001068115234
-MCD,McDonald's,Consumer Discretionary,,,S&P 500,290.1400146484375
-MCK,McKesson,Health Care,,,S&P 500,1106.8199462890625
-MDT,Medtronic,Health Care,,,S&P 500,93.36000061035156
-MRK,Merck & Co.,Health Care,,,S&P 500,138.0800018310547
-META,Meta Platforms,Communication Services,,,S&P 500,722.0700073242188
-MET,MetLife,Financials,,,S&P 500,92.87999725341797
-MTD,Mettler Toledo,Health Care,,,S&P 500,1687.4300537109375
-MGM,MGM Resorts,Consumer Discretionary,,,S&P 500,33.09000015258789
-MCHP,Microchip Technology,Information Technology,,,S&P 500,67.37000274658203
-MU,Micron Technology,Information Technology,,,S&P 500,712.3499755859375
-MSFT,Microsoft,Information Technology,,,S&P 500,461.8399963378906
-MAA,Mid-America Apartment Communities,Real Estate,,,S&P 500,121.9800033569336
-MRNA,Moderna,Health Care,,,S&P 500,251.0
-MDLZ,Mondelez International,Consumer Staples,,,S&P 500,64.4000015258789
-MPWR,Monolithic Power Systems,Information Technology,,,S&P 500,1426.06005859375
-MNST,Monster Beverage,Consumer Staples,,,S&P 500,44.310001373291016
-MCO,Moody's Corporation,Financials,,,S&P 500,482.4100036621094
-MS,Morgan Stanley,Financials,,,S&P 500,166.7899932861328
-MSI,Motorola Solutions,Information Technology,,,S&P 500,573.72998046875
-MSCI,MSCI,Financials,,,S&P 500,653.530029296875
-NDAQ,"Nasdaq, Inc.",Financials,,,S&P 500,115.51000213623047
-NTAP,NetApp,Information Technology,,,S&P 500,201.58999633789062
-NFLX,Netflix,Communication Services,,,S&P 500,63.029998779296875
-NEM,Newmont,Materials,,,S&P 500,106.37000274658203
-NWSA,News Corp (Class A),Communication Services,,,S&P 500,26.6299991607666
-NWS,News Corp (Class B),Communication Services,,,S&P 500,30.110000610351562
-NEE,NextEra Energy,Utilities,,,S&P 500,84.1500015258789
-NKE,"Nike, Inc.",Consumer Discretionary,,,S&P 500,33.41999816894531
-NI,NiSource,Utilities,,,S&P 500,43.689998626708984
-NDSN,Nordson Corporation,Industrials,,,S&P 500,325.1099853515625
-NSC,Norfolk Southern,Industrials,,,S&P 500,334.7900085449219
-NTRS,Northern Trust,Financials,,,S&P 500,156.2899932861328
-NOC,Northrop Grumman,Industrials,,,S&P 500,582.75
-NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,,,S&P 500,17.610000610351562
-NRG,NRG Energy,Utilities,,,S&P 500,107.61000061035156
-NUE,Nucor,Materials,,,S&P 500,283.8500061035156
-NVDA,Nvidia,Information Technology,,,S&P 500,140.11000061035156
-NVR,"NVR, Inc.",Consumer Discretionary,,,S&P 500,4770.169921875
-NXPI,NXP Semiconductors,Information Technology,,,S&P 500,269.1400146484375
-ORLY,O'Reilly Automotive,Consumer Discretionary,,,S&P 500,90.83999633789062
-OXY,Occidental Petroleum,Energy,,,S&P 500,53.34000015258789
-OKTA,"Okta, Inc.",Information Technology,,,S&P 500,242.5
-ODFL,Old Dominion,Industrials,,,S&P 500,172.5800018310547
-OMC,Omnicom Group,Communication Services,,,S&P 500,91.0999984741211
-ON,ON Semiconductor,Information Technology,,,S&P 500,67.55000305175781
-OKE,Oneok,Energy,,,S&P 500,95.4000015258789
-ORCL,Oracle Corporation,Information Technology,,,S&P 500,115.26000213623047
-OTIS,Otis Worldwide,Industrials,,,S&P 500,71.58000183105469
-PCAR,Paccar,Industrials,,,S&P 500,107.91000366210938
-PKG,Packaging Corporation of America,Materials,,,S&P 500,235.00999450683594
-PLTR,Palantir Technologies,Information Technology,,,S&P 500,208.52999877929688
-PANW,Palo Alto Networks,Information Technology,,,S&P 500,507.7099914550781
-PH,Parker Hannifin,Industrials,,,S&P 500,959.0599975585938
-PAYX,Paychex,Industrials,,,S&P 500,114.2300033569336
-PYPL,PayPal,Financials,,,S&P 500,56.4900016784668
-PNR,Pentair,Industrials,,,S&P 500,66.3499984741211
-PEP,PepsiCo,Consumer Staples,,,S&P 500,141.85000610351562
-PFE,Pfizer,Health Care,,,S&P 500,26.670000076293945
-PCG,PG&E Corporation,Utilities,,,S&P 500,14.949999809265137
-PM,Philip Morris International,Consumer Staples,,,S&P 500,185.6699981689453
-PSX,Phillips 66,Energy,,,S&P 500,261.8500061035156
-PNW,Pinnacle West Capital,Utilities,,,S&P 500,99.97000122070312
-PNC,PNC Financial Services,Financials,,,S&P 500,203.3000030517578
-PPG,PPG Industries,Materials,,,S&P 500,117.3499984741211
-PPL,PPL Corporation,Utilities,,,S&P 500,33.34000015258789
-PFG,Principal Financial Group,Financials,,,S&P 500,99.25
-PG,Procter & Gamble,Consumer Staples,,,S&P 500,175.30999755859375
-PGR,Progressive Corporation,Financials,,,S&P 500,232.3300018310547
-PLD,Prologis,Real Estate,,,S&P 500,131.63999938964844
-PRU,Prudential Financial,Financials,,,S&P 500,112.08999633789062
-PTC,PTC Inc.,Information Technology,,,S&P 500,197.19000244140625
-PEG,Public Service Enterprise Group,Utilities,,,S&P 500,75.41999816894531
-PSA,Public Storage,Real Estate,,,S&P 500,325.3399963378906
-PHM,PulteGroup,Consumer Discretionary,,,S&P 500,113.43000030517578
-Q,Qnity Electronics,Information Technology,,,S&P 500,108.52999877929688
-QCOM,Qualcomm,Information Technology,,,S&P 500,163.0800018310547
-PWR,Quanta Services,Industrials,,,S&P 500,669.2100219726562
-DGX,Quest Diagnostics,Health Care,,,S&P 500,273.30999755859375
-RL,Ralph Lauren Corporation,Consumer Discretionary,,,S&P 500,376.3800048828125
-RJF,Raymond James Financial,Financials,,,S&P 500,152.77999877929688
-RDDT,Reddit,Communication Services,,,S&P 500,107.66999816894531
-O,Realty Income,Real Estate,,,S&P 500,59.709999084472656
-REG,Regency Centers,Real Estate,,,S&P 500,73.83999633789062
-REGN,Regeneron Pharmaceuticals,Health Care,,,S&P 500,1048.050048828125
-RF,Regions Financial Corporation,Financials,,,S&P 500,24.5
-RSG,Republic Services,Industrials,,,S&P 500,251.83999633789062
-RMD,ResMed,Health Care,,,S&P 500,239.6199951171875
-RVTY,Revvity,Health Care,,,S&P 500,158.0800018310547
-HOOD,Robinhood Markets,Financials,,,S&P 500,72.06999969482422
-RKT,Rocket Companies,Financials,,,S&P 500,15.220000267028809
-ROK,Rockwell Automation,Industrials,,,S&P 500,404.1600036621094
-ROIV,Roivant Sciences,Health Care,,,S&P 500,42.66999816894531
-ROL,"Rollins, Inc.",Industrials,,,S&P 500,39.029998779296875
-ROP,Roper Technologies,Information Technology,,,S&P 500,458.8399963378906
-ROST,Ross Stores,Consumer Discretionary,,,S&P 500,197.85000610351562
-RCL,Royal Caribbean Group,Consumer Discretionary,,,S&P 500,303.3800048828125
-RTX,RTX Corporation,Industrials,,,S&P 500,208.9600067138672
-SPGI,S&P Global,Financials,,,S&P 500,471.04998779296875
-CRM,Salesforce,Information Technology,,,S&P 500,156.2899932861328
-SNDK,Sandisk,Information Technology,,,S&P 500,86.5199966430664
-SBAC,SBA Communications,Real Estate,,,S&P 500,189.1999969482422
-SLB,Schlumberger,Energy,,,S&P 500,47.65999984741211
-STX,Seagate Technology,Information Technology,,,S&P 500,602.760009765625
-SRE,Sempra,Utilities,,,S&P 500,78.87000274658203
-NOW,ServiceNow,Information Technology,,,S&P 500,80.25
-SN,SharkNinja,Consumer Discretionary,,,S&P 500,247.05999755859375
-SHW,Sherwin-Williams,Materials,,,S&P 500,343.5
-SPG,Simon Property Group,Real Estate,,,S&P 500,225.1300048828125
-SKYD,Skydance,Communication Services,,,S&P 500,8.680000305175781
-SWKS,Skyworks Solutions,Information Technology,,,S&P 500,78.52999877929688
-SJM,J.M. Smucker Company (The),Consumer Staples,,,S&P 500,130.27000427246094
-SW,Smurfit Westrock,Materials,,,S&P 500,39.290000915527344
-SNA,Snap-on,Industrials,,,S&P 500,353.010009765625
-SOLV,Solventum,Health Care,,,S&P 500,89.08000183105469
-SO,Southern Company,Utilities,,,S&P 500,94.08999633789062
-LUV,Southwest Airlines,Industrials,,,S&P 500,42.810001373291016
-SWK,Stanley Black & Decker,Industrials,,,S&P 500,101.55999755859375
-SBUX,Starbucks,Consumer Discretionary,,,S&P 500,107.81999969482422
-STT,State Street Corporation,Financials,,,S&P 500,157.2100067138672
-STLD,Steel Dynamics,Materials,,,S&P 500,229.77999877929688
-STE,Steris,Health Care,,,S&P 500,249.58999633789062
-SYK,Stryker Corporation,Health Care,,,S&P 500,295.6700134277344
-SMCI,Supermicro,Information Technology,,,S&P 500,26.34000015258789
-SYF,Synchrony Financial,Financials,,,S&P 500,62.709999084472656
-SNPS,Synopsys,Information Technology,,,S&P 500,419.6600036621094
-SYY,Sysco,Consumer Staples,,,S&P 500,79.48999786376953
-TMUS,T-Mobile US,Communication Services,,,S&P 500,171.60000610351562
-TROW,T. Rowe Price,Financials,,,S&P 500,94.37999725341797
-TTWO,Take-Two Interactive,Communication Services,,,S&P 500,208.82000732421875
-TPR,"Tapestry, Inc.",Consumer Discretionary,,,S&P 500,133.8300018310547
-TRGP,Targa Resources,Energy,,,S&P 500,320.1400146484375
-TGT,Target Corporation,Consumer Staples,,,S&P 500,161.9600067138672
-TEL,TE Connectivity,Information Technology,,,S&P 500,219.3699951171875
-TDY,Teledyne Technologies,Information Technology,,,S&P 500,666.8300170898438
-TER,Teradyne,Information Technology,,,S&P 500,220.30999755859375
-TSLA,"Tesla, Inc.",Consumer Discretionary,,,S&P 500,384.239990234375
-TXN,Texas Instruments,Information Technology,,,S&P 500,292.010009765625
-TPL,Texas Pacific Land Corporation,Energy,,,S&P 500,282.0400085449219
-TXT,Textron,Industrials,,,S&P 500,81.38999938964844
-TMO,Thermo Fisher Scientific,Health Care,,,S&P 500,729.6500244140625
-TJX,TJX Companies,Consumer Discretionary,,,S&P 500,141.17999267578125
-TKO,TKO Group Holdings,Communication Services,,,S&P 500,222.1699981689453
-TSCO,Tractor Supply,Consumer Discretionary,,,S&P 500,36.689998626708984
-TT,Trane Technologies,Industrials,,,S&P 500,392.42999267578125
-TDG,TransDigm Group,Industrials,,,S&P 500,1302.0
-TRV,Travelers Companies (The),Financials,,,S&P 500,388.2200012207031
-TRMB,Trimble Inc.,Information Technology,,,S&P 500,57.790000915527344
-TFC,Truist Financial,Financials,,,S&P 500,42.790000915527344
-TWLO,Twilio,Information Technology,,,S&P 500,175.47000122070312
-TYL,Tyler Technologies,Information Technology,,,S&P 500,415.19000244140625
-TSN,Tyson Foods,Consumer Staples,,,S&P 500,64.55000305175781
-USB,U.S. Bancorp,Financials,,,S&P 500,53.31999969482422
-UBER,Uber,Industrials,,,S&P 500,58.86000061035156
-UDR,"UDR, Inc.",Real Estate,,,S&P 500,38.29999923706055
-ULTA,Ulta Beauty,Consumer Discretionary,,,S&P 500,608.280029296875
-UNP,Union Pacific Corporation,Industrials,,,S&P 500,293.4700012207031
-UAL,United Airlines Holdings,Industrials,,,S&P 500,107.87999725341797
-UPS,United Parcel Service,Industrials,,,S&P 500,115.86000061035156
-URI,United Rentals,Industrials,,,S&P 500,1131.7099609375
-UNH,UnitedHealth Group,Health Care,,,S&P 500,353.8500061035156
-UHS,Universal Health Services,Health Care,,,S&P 500,198.30999755859375
-VLO,Valero Energy,Energy,,,S&P 500,377.7099914550781
-VEEV,Veeva Systems,Health Care,,,S&P 500,277.20001220703125
-VTR,Ventas,Real Estate,,,S&P 500,92.2300033569336
-VLTO,Veralto,Industrials,,,S&P 500,117.91999816894531
-VRSN,Verisign,Information Technology,,,S&P 500,349.1499938964844
-VRSK,Verisk Analytics,Industrials,,,S&P 500,214.82000732421875
-VZ,Verizon,Communication Services,,,S&P 500,51.45000076293945
-VRTX,Vertex Pharmaceuticals,Health Care,,,S&P 500,522.239990234375
-VRT,Vertiv,Industrials,,,S&P 500,183.4499969482422
-VTRS,Viatris,Health Care,,,S&P 500,19.290000915527344
-VICI,Vici Properties,Real Estate,,,S&P 500,24.079999923706055
-V,Visa Inc.,Financials,,,S&P 500,446.8900146484375
-VST,Vistra Corp.,Utilities,,,S&P 500,146.80999755859375
-VMRK,Vivmark Residential,Real Estate,,,S&P 500,68.08000183105469
-VMC,Vulcan Materials Company,Materials,,,S&P 500,287.69000244140625
-VYLR,Vylor,Consumer Staples,,,S&P 500,67.08999633789062
-WRB,W. R. Berkley Corporation,Financials,,,S&P 500,75.16999816894531
-GWW,W. W. Grainger,Industrials,,,S&P 500,1433.0899658203125
-WAB,Wabtec,Industrials,,,S&P 500,289.92999267578125
-WMT,Walmart,Consumer Staples,,,S&P 500,124.61000061035156
-DIS,Walt Disney Company (The),Communication Services,,,S&P 500,135.5
-WM,Waste Management,Industrials,,,S&P 500,243.4199981689453
-WAT,Waters Corporation,Health Care,,,S&P 500,485.4700012207031
-WEC,WEC Energy Group,Utilities,,,S&P 500,117.61000061035156
-WFC,Wells Fargo,Financials,,,S&P 500,79.33000183105469
-WELL,Welltower,Real Estate,,,S&P 500,263.0799865722656
-WST,West Pharmaceutical Services,Health Care,,,S&P 500,379.0199890136719
-WDC,Western Digital,Information Technology,,,S&P 500,350.8800048828125
-WY,Weyerhaeuser,Real Estate,,,S&P 500,19.31999969482422
-WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,,,S&P 500,175.14999389648438
-WMB,Williams Companies,Energy,,,S&P 500,74.47000122070312
-WTW,Willis Towers Watson,Financials,,,S&P 500,357.6700134277344
-WDAY,"Workday, Inc.",Information Technology,,,S&P 500,167.72000122070312
-WYNN,Wynn Resorts,Consumer Discretionary,,,S&P 500,81.52999877929688
-XEL,Xcel Energy,Utilities,,,S&P 500,79.7300033569336
-XYL,Xylem Inc.,Industrials,,,S&P 500,98.19000244140625
-YUM,Yum! Brands,Consumer Discretionary,,,S&P 500,165.91000366210938
-ZBRA,Zebra Technologies,Information Technology,,,S&P 500,332.2099914550781
-ZBH,Zimmer Biomet,Health Care,,,S&P 500,105.33999633789062
-ZTS,Zoetis,Health Care,,,S&P 500,82.63999938964844
-ESLT.TA,Elbit Systems,Industrials,,,TASE,838.4199829101562
-ICL.TA,ICL Group,Basic Materials,,,TASE,4.5787129402160645
-NVMI.TA,Nova,Technology,,,TASE,290.5208435058594
-CAMT.TA,Camtek,Technology,,,TASE,81.93167114257812
-NICE.TA,NICE,Technology,,,TASE,89.36071014404297
-TEVA.TA,Teva Pharmaceutical,Health Care,,,TASE,40.78390121459961
-ELAL.TA,El Al Israel Airlines,Industrials,,,TASE,6.358649730682373
-AZRG.TA,Azrieli Group,Real Estate,,,TASE,100.9742660522461
-FIBI.TA,First International Bank,Finance,,,TASE,64.89037322998047
-LUMI.TA,Bank Leumi,Finance,,,TASE,23.045177459716797
-POLI.TA,Bank Hapoalim,Finance,,,TASE,22.917823791503906
-DSCT.TA,Israel Discount Bank,Finance,,,TASE,9.469748497009277
+MMM,3M,Industrials,,,S&P 500,188.44000244140625
+AOS,A. O. Smith,Industrials,,,S&P 500,60.77000045776367
+ABT,Abbott Laboratories,Health Care,,,S&P 500,111.44000244140625
+ABBV,AbbVie,Health Care,,,S&P 500,291.989990234375
+ACN,Accenture,Information Technology,,,S&P 500,231.25
+ADBE,Adobe Inc.,Information Technology,,,S&P 500,201.7899932861328
+AMD,Advanced Micro Devices,Information Technology,,,S&P 500,473.04998779296875
+AFL,Aflac,Financials,,,S&P 500,116.70999908447266
+A,Agilent Technologies,Health Care,,,S&P 500,183.7100067138672
+APD,Air Products,Materials,,,S&P 500,293.5899963378906
+ABNB,Airbnb,Consumer Discretionary,,,S&P 500,181.7100067138672
+AKAM,Akamai Technologies,Information Technology,,,S&P 500,125.31999969482422
+ALB,Albemarle Corporation,Materials,,,S&P 500,79.55999755859375
+ALGN,Align Technology,Health Care,,,S&P 500,143.22000122070312
+ALLE,Allegion,Industrials,,,S&P 500,182.4199981689453
+LNT,Alliant Energy,Utilities,,,S&P 500,70.2300033569336
+ALL,Allstate,Financials,,,S&P 500,263.3800048828125
+GOOGL,Alphabet Inc. (Class A),Communication Services,,,S&P 500,282.04998779296875
+GOOG,Alphabet Inc. (Class C),Communication Services,,,S&P 500,278.3900146484375
+MO,Altria,Consumer Staples,,,S&P 500,77.26000213623047
+AMZN,Amazon,Consumer Discretionary,,,S&P 500,271.8399963378906
+AMCR,Amcor,Materials,,,S&P 500,40.720001220703125
+AEE,Ameren,Utilities,,,S&P 500,107.98999786376953
+AEP,American Electric Power,Utilities,,,S&P 500,124.86000061035156
+AXP,American Express,Financials,,,S&P 500,301.4700012207031
+AIG,American International Group,Financials,,,S&P 500,77.29000091552734
+AMT,American Tower,Real Estate,,,S&P 500,196.75999450683594
+AWK,American Water Works,Utilities,,,S&P 500,152.0500030517578
+AMP,Ameriprise Financial,Financials,,,S&P 500,473.82000732421875
+AME,Ametek,Industrials,,,S&P 500,238.58999633789062
+AMGN,Amgen,Health Care,,,S&P 500,472.8900146484375
+APH,Amphenol,Information Technology,,,S&P 500,77.75
+ADI,Analog Devices,Information Technology,,,S&P 500,354.55999755859375
+AON,Aon plc,Financials,,,S&P 500,325.8999938964844
+APA,APA Corporation,Energy,,,S&P 500,42.95000076293945
+APO,Apollo Global Management,Financials,,,S&P 500,114.13999938964844
+AAPL,Apple Inc.,Information Technology,,,S&P 500,339.9800109863281
+AMAT,Applied Materials,Information Technology,,,S&P 500,291.1300048828125
+APP,AppLovin,Communication Services,,,S&P 500,495.1400146484375
+APTV,Aptiv,Consumer Discretionary,,,S&P 500,36.65999984741211
+ACGL,Arch Capital Group,Financials,,,S&P 500,103.47000122070312
+ADM,Archer Daniels Midland,Consumer Staples,,,S&P 500,62.02000045776367
+ARES,Ares Management,Financials,,,S&P 500,127.30000305175781
+ANET,Arista Networks,Information Technology,,,S&P 500,233.24000549316406
+AJG,Arthur J. Gallagher & Co.,Financials,,,S&P 500,284.8800048828125
+AIZ,Assurant,Financials,,,S&P 500,305.79998779296875
+T,AT&T,Communication Services,,,S&P 500,24.209999084472656
+ATO,Atmos Energy,Utilities,,,S&P 500,164.5800018310547
+ADSK,Autodesk,Information Technology,,,S&P 500,216.19000244140625
+ADP,Automatic Data Processing,Industrials,,,S&P 500,321.510009765625
+AZO,AutoZone,Consumer Discretionary,,,S&P 500,3050.760009765625
+AVY,Avery Dennison,Materials,,,S&P 500,175.07000732421875
+AXON,Axon Enterprise,Industrials,,,S&P 500,433.05999755859375
+BKR,Baker Hughes,Energy,,,S&P 500,48.58000183105469
+BALL,Ball Corporation,Materials,,,S&P 500,64.77999877929688
+BAC,Bank of America,Financials,,,S&P 500,46.70000076293945
+BAX,Baxter International,Health Care,,,S&P 500,25.799999237060547
+BDX,Becton Dickinson,Health Care,,,S&P 500,213.74000549316406
+BRK-B,Berkshire Hathaway,Financials,,,S&P 500,591.3599853515625
+BBY,Best Buy,Consumer Discretionary,,,S&P 500,94.11000061035156
+BIIB,Biogen,Health Care,,,S&P 500,304.3800048828125
+BLK,BlackRock,Financials,,,S&P 500,1121.93994140625
+BX,Blackstone Inc.,Financials,,,S&P 500,113.41999816894531
+XYZ,"Block, Inc.",Financials,,,S&P 500,72.48999786376953
+BE,Bloom Energy,Industrials,,,S&P 500,210.36000061035156
+BNY,BNY Mellon,Financials,,,S&P 500,140.25999450683594
+BA,Boeing,Industrials,,,S&P 500,160.58999633789062
+BKNG,Booking Holdings,Consumer Discretionary,,,S&P 500,146.77999877929688
+BSX,Boston Scientific,Health Care,,,S&P 500,45.33000183105469
+BMY,Bristol Myers Squibb,Health Care,,,S&P 500,56.040000915527344
+AVGO,Broadcom,Information Technology,,,S&P 500,393.69000244140625
+BR,Broadridge Financial Solutions,Industrials,,,S&P 500,196.99000549316406
+BRO,Brown & Brown,Financials,,,S&P 500,73.2300033569336
+BF-B,Brown–Forman,Consumer Staples,,,S&P 500,26.979999542236328
+BG,Bunge Global,Consumer Staples,,,S&P 500,87.87999725341797
+BXP,"BXP, Inc.",Real Estate,,,S&P 500,62.58000183105469
+CHRW,C.H. Robinson,Industrials,,,S&P 500,145.4199981689453
+CDNS,Cadence Design Systems,Information Technology,,,S&P 500,272.1499938964844
+CPT,Camden Property Trust,Real Estate,,,S&P 500,99.27999877929688
+COF,Capital One,Financials,,,S&P 500,166.7899932861328
+CAH,Cardinal Health,Health Care,,,S&P 500,282.94000244140625
+CCL,Carnival Corporation,Consumer Discretionary,,,S&P 500,30.229999542236328
+CARR,Carrier Global,Industrials,,,S&P 500,49.400001525878906
+CVNA,Carvana,Consumer Discretionary,,,S&P 500,78.0199966430664
+CASY,Casey's,Consumer Staples,,,S&P 500,770.7999877929688
+CAT,Caterpillar Inc.,Industrials,,,S&P 500,574.1199951171875
+CBOE,Cboe Global Markets,Financials,,,S&P 500,382.3599853515625
+CBRE,CBRE Group,Real Estate,,,S&P 500,137.3000030517578
+CDW,CDW Corporation,Information Technology,,,S&P 500,189.61000061035156
+COR,Cencora,Health Care,,,S&P 500,365.75
+CNC,Centene Corporation,Health Care,,,S&P 500,64.22000122070312
+CNP,CenterPoint Energy,Utilities,,,S&P 500,39.97999954223633
+CF,CF Industries,Materials,,,S&P 500,110.05000305175781
+CRL,Charles River Laboratories,Health Care,,,S&P 500,360.5299987792969
+SCHW,Charles Schwab Corporation,Financials,,,S&P 500,93.47000122070312
+CHTR,Charter Communications,Communication Services,,,S&P 500,179.1999969482422
+LNG,Cheniere Energy,Energy,,,S&P 500,317.8599853515625
+CVX,Chevron Corporation,Energy,,,S&P 500,213.1199951171875
+CMG,Chipotle Mexican Grill,Consumer Discretionary,,,S&P 500,37.25
+CB,Chubb Limited,Financials,,,S&P 500,364.2300109863281
+CHD,Church & Dwight,Consumer Staples,,,S&P 500,107.33000183105469
+CIEN,Ciena,Information Technology,,,S&P 500,261.1099853515625
+CI,Cigna,Health Care,,,S&P 500,264.25
+CINF,Cincinnati Financial,Financials,,,S&P 500,180.1699981689453
+CTAS,Cintas,Industrials,,,S&P 500,228.9499969482422
+CSCO,Cisco,Information Technology,,,S&P 500,137.3800048828125
+C,Citigroup,Financials,,,S&P 500,110.6500015258789
+CFG,Citizens Financial Group,Financials,,,S&P 500,55.0
+CLX,Clorox,Consumer Staples,,,S&P 500,102.73999786376953
+CME,CME Group,Financials,,,S&P 500,324.2200012207031
+CMS,CMS Energy,Utilities,,,S&P 500,69.86000061035156
+KO,Coca-Cola Company (The),Consumer Staples,,,S&P 500,94.11000061035156
+CTSH,Cognizant,Information Technology,,,S&P 500,61.02000045776367
+COHR,Coherent Corp.,Information Technology,,,S&P 500,244.52000427246094
+COIN,Coinbase,Financials,,,S&P 500,93.30000305175781
+CL,Colgate-Palmolive,Consumer Staples,,,S&P 500,94.19999694824219
+CMCSA,Comcast,Communication Services,,,S&P 500,27.3700008392334
+FIX,Comfort Systems USA,Industrials,,,S&P 500,1174.530029296875
+COP,ConocoPhillips,Energy,,,S&P 500,138.38999938964844
+ED,Consolidated Edison,Utilities,,,S&P 500,116.61000061035156
+STZ,Constellation Brands,Consumer Staples,,,S&P 500,128.13999938964844
+CEG,Constellation Energy,Utilities,,,S&P 500,270.989990234375
+COO,Cooper Companies (The),Health Care,,,S&P 500,58.31999969482422
+CPRT,Copart,Industrials,,,S&P 500,33.65999984741211
+GLW,Corning Inc.,Information Technology,,,S&P 500,104.44000244140625
+CPAY,Corpay,Financials,,,S&P 500,465.7099914550781
+CSGP,CoStar Group,Real Estate,,,S&P 500,30.959999084472656
+COST,Costco,Consumer Staples,,,S&P 500,1053.8299560546875
+CRH,CRH plc,Materials,,,S&P 500,86.26000213623047
+CRWD,CrowdStrike,Information Technology,,,S&P 500,272.1000061035156
+CCI,Crown Castle,Real Estate,,,S&P 500,89.1500015258789
+CSX,CSX Corporation,Industrials,,,S&P 500,49.619998931884766
+CMI,Cummins,Industrials,,,S&P 500,446.260009765625
+CVS,CVS Health,Health Care,,,S&P 500,79.69000244140625
+DHR,Danaher Corporation,Health Care,,,S&P 500,237.22999572753906
+DRI,Darden Restaurants,Consumer Discretionary,,,S&P 500,248.3000030517578
+DDOG,Datadog,Information Technology,,,S&P 500,202.44000244140625
+DVA,DaVita,Health Care,,,S&P 500,162.35000610351562
+DECK,Deckers Brands,Consumer Discretionary,,,S&P 500,73.44999694824219
+DE,Deere & Company,Industrials,,,S&P 500,627.6799926757812
+DELL,Dell Technologies,Information Technology,,,S&P 500,359.3599853515625
+DAL,Delta Air Lines,Industrials,,,S&P 500,84.47000122070312
+DVN,Devon Energy,Energy,,,S&P 500,44.029998779296875
+DXCM,Dexcom,Health Care,,,S&P 500,82.01000213623047
+FANG,Diamondback Energy,Energy,,,S&P 500,174.69000244140625
+DLR,Digital Realty,Real Estate,,,S&P 500,169.9199981689453
+DG,Dollar General,Consumer Staples,,,S&P 500,141.9199981689453
+DLTR,Dollar Tree,Consumer Staples,,,S&P 500,149.3800048828125
+D,Dominion Energy,Utilities,,,S&P 500,66.26000213623047
+DPZ,Domino's,Consumer Discretionary,,,S&P 500,378.2300109863281
+DASH,DoorDash,Consumer Discretionary,,,S&P 500,172.3699951171875
+DOV,Dover Corporation,Industrials,,,S&P 500,193.8800048828125
+DOW,Dow Inc.,Materials,,,S&P 500,26.209999084472656
+DHI,D. R. Horton,Consumer Discretionary,,,S&P 500,127.08999633789062
+DTE,DTE Energy,Utilities,,,S&P 500,135.0
+DUK,Duke Energy,Utilities,,,S&P 500,127.98999786376953
+DD,DuPont,Industrials,,,S&P 500,151.80999755859375
+ETN,Eaton Corporation,Industrials,,,S&P 500,331.1400146484375
+EBAY,eBay Inc.,Consumer Discretionary,,,S&P 500,95.33999633789062
+ECHO,EchoStar,Communication Services,,,S&P 500,99.5199966430664
+ECL,Ecolab,Materials,,,S&P 500,304.19000244140625
+EIX,Edison International,Utilities,,,S&P 500,64.2699966430664
+EW,Edwards Lifesciences,Health Care,,,S&P 500,104.26000213623047
+ELV,Elevance Health,Health Care,,,S&P 500,392.07000732421875
+EME,Emcor,Industrials,,,S&P 500,684.75
+EMR,Emerson Electric,Industrials,,,S&P 500,162.80999755859375
+ETR,Entergy,Utilities,,,S&P 500,105.56999969482422
+EOG,EOG Resources,Energy,,,S&P 500,149.4600067138672
+EQT,EQT Corporation,Energy,,,S&P 500,47.060001373291016
+EFX,Equifax,Industrials,,,S&P 500,170.13999938964844
+EQIX,Equinix,Real Estate,,,S&P 500,1064.8399658203125
+ERIE,Erie Indemnity,Financials,,,S&P 500,252.8699951171875
+ESS,Essex Property Trust,Real Estate,,,S&P 500,275.6300048828125
+EL,Estée Lauder Companies (The),Consumer Staples,,,S&P 500,101.12999725341797
+EG,Everest Group,Financials,,,S&P 500,408.0899963378906
+EVRG,Evergy,Utilities,,,S&P 500,83.30999755859375
+P,Everpure,Information Technology,,,S&P 500,139.1699981689453
+ES,Eversource Energy,Utilities,,,S&P 500,69.12999725341797
+EXC,Exelon,Utilities,,,S&P 500,43.61000061035156
+EXE,Expand Energy,Energy,,,S&P 500,82.52999877929688
+EXPE,Expedia Group,Consumer Discretionary,,,S&P 500,229.9499969482422
+EXPD,Expeditors International,Industrials,,,S&P 500,203.85000610351562
+EXR,Extra Space Storage,Real Estate,,,S&P 500,156.72000122070312
+XOM,ExxonMobil,Energy,,,S&P 500,161.80999755859375
+FFIV,"F5, Inc.",Information Technology,,,S&P 500,465.82000732421875
+FDS,FactSet,Financials,,,S&P 500,310.8399963378906
+FICO,Fair Isaac,Information Technology,,,S&P 500,604.72998046875
+FAST,Fastenal,Industrials,,,S&P 500,51.849998474121094
+FRT,Federal Realty Investment Trust,Real Estate,,,S&P 500,109.41000366210938
+FDX,FedEx,Industrials,,,S&P 500,310.75
+FDXF,FedEx Freight,Industrials,,,S&P 500,121.29000091552734
+FERG,Ferguson Enterprises,Industrials,,,S&P 500,238.89999389648438
+FIS,Fidelity National Information Services,Financials,,,S&P 500,23.959999084472656
+FITB,Fifth Third Bancorp,Financials,,,S&P 500,46.400001525878906
+FSLR,First Solar,Information Technology,,,S&P 500,146.5399932861328
+FE,FirstEnergy,Utilities,,,S&P 500,45.36000061035156
+FISV,Fiserv,Financials,,,S&P 500,48.38999938964844
+FLEX,Flex Ltd.,Information Technology,,,S&P 500,85.98999786376953
+F,Ford Motor Company,Consumer Discretionary,,,S&P 500,12.430000305175781
+FTNT,Fortinet,Information Technology,,,S&P 500,214.82000732421875
+FTV,Fortive,Industrials,,,S&P 500,64.19000244140625
+FOXA,Fox Corporation (Class A),Communication Services,,,S&P 500,74.18000030517578
+FOX,Fox Corporation (Class B),Communication Services,,,S&P 500,66.2699966430664
+BEN,Franklin Resources,Financials,,,S&P 500,30.770000457763672
+FCX,Freeport-McMoRan,Materials,,,S&P 500,50.029998779296875
+GRMN,Garmin,Consumer Discretionary,,,S&P 500,287.82000732421875
+IT,Gartner,Information Technology,,,S&P 500,177.74000549316406
+GE,GE Aerospace,Industrials,,,S&P 500,351.42999267578125
+GEHC,GE HealthCare,Health Care,,,S&P 500,79.2699966430664
+GEV,GE Vernova,Industrials,,,S&P 500,807.0499877929688
+GEN,Gen Digital,Information Technology,,,S&P 500,34.86000061035156
+GNRC,Generac,Industrials,,,S&P 500,238.77000427246094
+GD,General Dynamics,Industrials,,,S&P 500,382.8599853515625
+GIS,General Mills,Consumer Staples,,,S&P 500,30.18000030517578
+GM,General Motors,Consumer Discretionary,,,S&P 500,90.62999725341797
+GPC,Genuine Parts Company,Consumer Discretionary,,,S&P 500,118.05999755859375
+GILD,Gilead Sciences,Health Care,,,S&P 500,164.58999633789062
+GPN,Global Payments,Financials,,,S&P 500,87.2300033569336
+GL,Globe Life,Financials,,,S&P 500,141.1300048828125
+GDDY,GoDaddy,Information Technology,,,S&P 500,105.4800033569336
+GS,Goldman Sachs,Financials,,,S&P 500,803.219970703125
+HAL,Halliburton,Energy,,,S&P 500,31.299999237060547
+HIG,Hartford (The),Financials,,,S&P 500,128.47000122070312
+HAS,Hasbro,Consumer Discretionary,,,S&P 500,103.9000015258789
+HCA,HCA Healthcare,Health Care,,,S&P 500,512.1900024414062
+DOC,Healthpeak Properties,Real Estate,,,S&P 500,20.549999237060547
+HSIC,Henry Schein,Health Care,,,S&P 500,84.77999877929688
+HSY,Hershey Company (The),Consumer Staples,,,S&P 500,175.74000549316406
+HPE,Hewlett Packard Enterprise,Information Technology,,,S&P 500,49.439998626708984
+HLT,Hilton Worldwide,Consumer Discretionary,,,S&P 500,357.4200134277344
+HD,Home Depot (The),Consumer Discretionary,,,S&P 500,324.489990234375
+HONA,Honeywell Aerospace,Industrials,,,S&P 500,170.19000244140625
+HON,Honeywell Technologies,Industrials,,,S&P 500,233.2100067138672
+HRL,Hormel Foods,Consumer Staples,,,S&P 500,18.549999237060547
+HST,Host Hotels & Resorts,Real Estate,,,S&P 500,24.170000076293945
+HWM,Howmet Aerospace,Industrials,,,S&P 500,245.7100067138672
+HPQ,HP Inc.,Information Technology,,,S&P 500,32.0099983215332
+HUBB,Hubbell Incorporated,Industrials,,,S&P 500,440.2900085449219
+HUM,Humana,Health Care,,,S&P 500,442.2300109863281
+HBAN,Huntington Bancshares,Financials,,,S&P 500,13.260000228881836
+HII,Huntington Ingalls Industries,Industrials,,,S&P 500,323.1199951171875
+IBM,IBM,Information Technology,,,S&P 500,285.5899963378906
+IEX,IDEX Corporation,Industrials,,,S&P 500,229.1300048828125
+IDXX,Idexx Laboratories,Health Care,,,S&P 500,726.2999877929688
+ITW,Illinois Tool Works,Industrials,,,S&P 500,276.79998779296875
+ILMN,"Illumina, Inc.",Health Care,,,S&P 500,233.25999450683594
+INCY,Incyte,Health Care,,,S&P 500,113.20999908447266
+IR,Ingersoll Rand,Industrials,,,S&P 500,83.69000244140625
+PODD,Insulet Corporation,Health Care,,,S&P 500,138.8800048828125
+INTC,Intel,Information Technology,,,S&P 500,56.56999969482422
+IBKR,Interactive Brokers,Financials,,,S&P 500,80.19000244140625
+ICE,Intercontinental Exchange,Financials,,,S&P 500,180.9499969482422
+IFF,International Flavors & Fragrances,Materials,,,S&P 500,78.41999816894531
+IP,International Paper,Materials,,,S&P 500,29.940000534057617
+INTU,Intuit,Information Technology,,,S&P 500,275.70001220703125
+ISRG,Intuitive Surgical,Health Care,,,S&P 500,429.760009765625
+IVZ,Invesco,Financials,,,S&P 500,27.760000228881836
+INVH,Invitation Homes,Real Estate,,,S&P 500,27.280000686645508
+IQV,IQVIA,Health Care,,,S&P 500,274.0199890136719
+IRM,Iron Mountain,Real Estate,,,S&P 500,114.95999908447266
+JBHT,J.B. Hunt,Industrials,,,S&P 500,224.17999267578125
+JBL,Jabil,Information Technology,,,S&P 500,293.8900146484375
+JKHY,Jack Henry & Associates,Financials,,,S&P 500,154.91000366210938
+J,Jacobs Solutions,Industrials,,,S&P 500,143.8699951171875
+JNJ,Johnson & Johnson,Health Care,,,S&P 500,257.92999267578125
+JCI,Johnson Controls,Industrials,,,S&P 500,141.52999877929688
+JPM,JPMorgan Chase,Financials,,,S&P 500,308.2200012207031
+KDP,Keurig Dr Pepper,Consumer Staples,,,S&P 500,33.09000015258789
+KEY,KeyCorp,Financials,,,S&P 500,17.8700008392334
+KEYS,Keysight Technologies,Information Technology,,,S&P 500,299.6300048828125
+KMB,Kimberly-Clark,Consumer Staples,,,S&P 500,99.76000213623047
+KIM,Kimco Realty,Real Estate,,,S&P 500,24.809999465942383
+KMI,Kinder Morgan,Energy,,,S&P 500,34.040000915527344
+KKR,KKR & Co.,Financials,,,S&P 500,91.36000061035156
+KLAC,KLA Corporation,Information Technology,,,S&P 500,137.2899932861328
+KHC,Kraft Heinz,Consumer Staples,,,S&P 500,23.979999542236328
+KR,Kroger,Consumer Staples,,,S&P 500,68.08999633789062
+LHX,L3Harris,Industrials,,,S&P 500,275.9100036621094
+LH,Labcorp,Health Care,,,S&P 500,381.760009765625
+LRCX,Lam Research,Information Technology,,,S&P 500,175.83999633789062
+LVS,Las Vegas Sands,Consumer Discretionary,,,S&P 500,35.849998474121094
+LDOS,Leidos,Industrials,,,S&P 500,142.14999389648438
+LEN,Lennar,Consumer Discretionary,,,S&P 500,60.630001068115234
+LII,Lennox International,Industrials,,,S&P 500,343.95001220703125
+LLY,Lilly (Eli),Health Care,,,S&P 500,1339.25
+LIN,Linde plc,Materials,,,S&P 500,506.2699890136719
+LYV,Live Nation Entertainment,Communication Services,,,S&P 500,193.19000244140625
+LMT,Lockheed Martin,Industrials,,,S&P 500,634.3099975585938
+L,Loews Corporation,Financials,,,S&P 500,105.68000030517578
+LOW,Lowe's,Consumer Discretionary,,,S&P 500,215.5500030517578
+LULU,Lululemon Athletica,Consumer Discretionary,,,S&P 500,97.86000061035156
+LITE,Lumentum,Information Technology,,,S&P 500,620.4099731445312
+LYB,LyondellBasell,Materials,,,S&P 500,46.95000076293945
+MTB,M&T Bank,Financials,,,S&P 500,189.05999755859375
+MPC,Marathon Petroleum,Energy,,,S&P 500,376.1300048828125
+MAR,Marriott International,Consumer Discretionary,,,S&P 500,408.3800048828125
+MRSH,Marsh McLennan,Financials,,,S&P 500,213.24000549316406
+MLM,Martin Marietta Materials,Materials,,,S&P 500,558.27001953125
+MRVL,Marvell Technology,Information Technology,,,S&P 500,157.9600067138672
+MAS,Masco,Industrials,,,S&P 500,76.33000183105469
+MA,Mastercard,Financials,,,S&P 500,676.52001953125
+MKC,McCormick & Company,Consumer Staples,,,S&P 500,46.66999816894531
+MCD,McDonald's,Consumer Discretionary,,,S&P 500,288.7200012207031
+MCK,McKesson,Health Care,,,S&P 500,1105.25
+MDT,Medtronic,Health Care,,,S&P 500,92.98999786376953
+MRK,Merck & Co.,Health Care,,,S&P 500,137.1999969482422
+META,Meta Platforms,Communication Services,,,S&P 500,705.1900024414062
+MET,MetLife,Financials,,,S&P 500,92.1500015258789
+MTD,Mettler Toledo,Health Care,,,S&P 500,1672.93994140625
+MGM,MGM Resorts,Consumer Discretionary,,,S&P 500,32.150001525878906
+MCHP,Microchip Technology,Information Technology,,,S&P 500,65.9000015258789
+MU,Micron Technology,Information Technology,,,S&P 500,698.219970703125
+MSFT,Microsoft,Information Technology,,,S&P 500,462.1700134277344
+MAA,Mid-America Apartment Communities,Real Estate,,,S&P 500,119.91000366210938
+MRNA,Moderna,Health Care,,,S&P 500,259.8800048828125
+MDLZ,Mondelez International,Consumer Staples,,,S&P 500,63.16999816894531
+MPWR,Monolithic Power Systems,Information Technology,,,S&P 500,1405.97998046875
+MNST,Monster Beverage,Consumer Staples,,,S&P 500,43.93000030517578
+MCO,Moody's Corporation,Financials,,,S&P 500,480.67999267578125
+MS,Morgan Stanley,Financials,,,S&P 500,164.3699951171875
+MSI,Motorola Solutions,Information Technology,,,S&P 500,573.6500244140625
+MSCI,MSCI,Financials,,,S&P 500,652.1799926757812
+NDAQ,"Nasdaq, Inc.",Financials,,,S&P 500,115.62000274658203
+NTAP,NetApp,Information Technology,,,S&P 500,206.0500030517578
+NFLX,Netflix,Communication Services,,,S&P 500,62.279998779296875
+NEM,Newmont,Materials,,,S&P 500,104.7699966430664
+NWSA,News Corp (Class A),Communication Services,,,S&P 500,26.3799991607666
+NWS,News Corp (Class B),Communication Services,,,S&P 500,30.010000228881836
+NEE,NextEra Energy,Utilities,,,S&P 500,83.12000274658203
+NKE,"Nike, Inc.",Consumer Discretionary,,,S&P 500,32.470001220703125
+NI,NiSource,Utilities,,,S&P 500,42.970001220703125
+NDSN,Nordson Corporation,Industrials,,,S&P 500,322.94000244140625
+NSC,Norfolk Southern,Industrials,,,S&P 500,331.4100036621094
+NTRS,Northern Trust,Financials,,,S&P 500,154.6699981689453
+NOC,Northrop Grumman,Industrials,,,S&P 500,587.760009765625
+NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,,,S&P 500,17.969999313354492
+NRG,NRG Energy,Utilities,,,S&P 500,106.73999786376953
+NUE,Nucor,Materials,,,S&P 500,278.1499938964844
+NVDA,Nvidia,Information Technology,,,S&P 500,136.6699981689453
+NVR,"NVR, Inc.",Consumer Discretionary,,,S&P 500,4703.8701171875
+NXPI,NXP Semiconductors,Information Technology,,,S&P 500,266.29998779296875
+ORLY,O'Reilly Automotive,Consumer Discretionary,,,S&P 500,89.77999877929688
+OXY,Occidental Petroleum,Energy,,,S&P 500,52.84000015258789
+OKTA,"Okta, Inc.",Information Technology,,,S&P 500,254.0500030517578
+ODFL,Old Dominion,Industrials,,,S&P 500,170.94000244140625
+OMC,Omnicom Group,Communication Services,,,S&P 500,91.58000183105469
+ON,ON Semiconductor,Information Technology,,,S&P 500,66.5199966430664
+OKE,Oneok,Energy,,,S&P 500,94.9000015258789
+ORCL,Oracle Corporation,Information Technology,,,S&P 500,113.41999816894531
+OTIS,Otis Worldwide,Industrials,,,S&P 500,69.66000366210938
+PCAR,Paccar,Industrials,,,S&P 500,106.04000091552734
+PKG,Packaging Corporation of America,Materials,,,S&P 500,229.91000366210938
+PLTR,Palantir Technologies,Information Technology,,,S&P 500,212.9199981689453
+PANW,Palo Alto Networks,Information Technology,,,S&P 500,522.9199829101562
+PH,Parker Hannifin,Industrials,,,S&P 500,950.9600219726562
+PAYX,Paychex,Industrials,,,S&P 500,114.30000305175781
+PYPL,PayPal,Financials,,,S&P 500,55.84000015258789
+PNR,Pentair,Industrials,,,S&P 500,64.9000015258789
+PEP,PepsiCo,Consumer Staples,,,S&P 500,138.77999877929688
+PFE,Pfizer,Health Care,,,S&P 500,26.549999237060547
+PCG,PG&E Corporation,Utilities,,,S&P 500,14.619999885559082
+PM,Philip Morris International,Consumer Staples,,,S&P 500,184.47999572753906
+PSX,Phillips 66,Energy,,,S&P 500,260.1400146484375
+PNW,Pinnacle West Capital,Utilities,,,S&P 500,99.0999984741211
+PNC,PNC Financial Services,Financials,,,S&P 500,200.4199981689453
+PPG,PPG Industries,Materials,,,S&P 500,115.48999786376953
+PPL,PPL Corporation,Utilities,,,S&P 500,32.900001525878906
+PFG,Principal Financial Group,Financials,,,S&P 500,97.86000061035156
+PG,Procter & Gamble,Consumer Staples,,,S&P 500,173.85000610351562
+PGR,Progressive Corporation,Financials,,,S&P 500,231.75
+PLD,Prologis,Real Estate,,,S&P 500,129.5800018310547
+PRU,Prudential Financial,Financials,,,S&P 500,111.0199966430664
+PTC,PTC Inc.,Information Technology,,,S&P 500,197.13999938964844
+PEG,Public Service Enterprise Group,Utilities,,,S&P 500,74.22000122070312
+PSA,Public Storage,Real Estate,,,S&P 500,321.70001220703125
+PHM,PulteGroup,Consumer Discretionary,,,S&P 500,110.5199966430664
+Q,Qnity Electronics,Information Technology,,,S&P 500,107.19999694824219
+QCOM,Qualcomm,Information Technology,,,S&P 500,160.3800048828125
+PWR,Quanta Services,Industrials,,,S&P 500,669.239990234375
+DGX,Quest Diagnostics,Health Care,,,S&P 500,273.6300048828125
+RL,Ralph Lauren Corporation,Consumer Discretionary,,,S&P 500,372.8900146484375
+RJF,Raymond James Financial,Financials,,,S&P 500,151.22999572753906
+RDDT,Reddit,Communication Services,,,S&P 500,107.58999633789062
+O,Realty Income,Real Estate,,,S&P 500,58.90999984741211
+REG,Regency Centers,Real Estate,,,S&P 500,72.66999816894531
+REGN,Regeneron Pharmaceuticals,Health Care,,,S&P 500,1038.25
+RF,Regions Financial Corporation,Financials,,,S&P 500,24.139999389648438
+RSG,Republic Services,Industrials,,,S&P 500,251.16000366210938
+RMD,ResMed,Health Care,,,S&P 500,237.7899932861328
+RVTY,Revvity,Health Care,,,S&P 500,156.1199951171875
+HOOD,Robinhood Markets,Financials,,,S&P 500,70.27999877929688
+RKT,Rocket Companies,Financials,,,S&P 500,14.609999656677246
+ROK,Rockwell Automation,Industrials,,,S&P 500,398.0199890136719
+ROIV,Roivant Sciences,Health Care,,,S&P 500,42.630001068115234
+ROL,"Rollins, Inc.",Industrials,,,S&P 500,38.77000045776367
+ROP,Roper Technologies,Information Technology,,,S&P 500,455.8599853515625
+ROST,Ross Stores,Consumer Discretionary,,,S&P 500,196.2100067138672
+RCL,Royal Caribbean Group,Consumer Discretionary,,,S&P 500,306.8900146484375
+RTX,RTX Corporation,Industrials,,,S&P 500,209.3000030517578
+SPGI,S&P Global,Financials,,,S&P 500,469.739990234375
+CRM,Salesforce,Information Technology,,,S&P 500,152.9499969482422
+SNDK,Sandisk,Information Technology,,,S&P 500,85.55000305175781
+SBAC,SBA Communications,Real Estate,,,S&P 500,184.57000732421875
+SLB,Schlumberger,Energy,,,S&P 500,47.06999969482422
+STX,Seagate Technology,Information Technology,,,S&P 500,606.5800170898438
+SRE,Sempra,Utilities,,,S&P 500,77.87999725341797
+NOW,ServiceNow,Information Technology,,,S&P 500,81.0199966430664
+SN,SharkNinja,Consumer Discretionary,,,S&P 500,244.3300018310547
+SHW,Sherwin-Williams,Materials,,,S&P 500,337.2099914550781
+SPG,Simon Property Group,Real Estate,,,S&P 500,221.99000549316406
+SKYD,Skydance,Communication Services,,,S&P 500,8.130000114440918
+SWKS,Skyworks Solutions,Information Technology,,,S&P 500,77.55999755859375
+SJM,J.M. Smucker Company (The),Consumer Staples,,,S&P 500,128.19000244140625
+SW,Smurfit Westrock,Materials,,,S&P 500,38.459999084472656
+SNA,Snap-on,Industrials,,,S&P 500,348.1499938964844
+SOLV,Solventum,Health Care,,,S&P 500,88.20999908447266
+SO,Southern Company,Utilities,,,S&P 500,93.2699966430664
+LUV,Southwest Airlines,Industrials,,,S&P 500,43.7599983215332
+SWK,Stanley Black & Decker,Industrials,,,S&P 500,99.36000061035156
+SBUX,Starbucks,Consumer Discretionary,,,S&P 500,107.37000274658203
+STT,State Street Corporation,Financials,,,S&P 500,155.74000549316406
+STLD,Steel Dynamics,Materials,,,S&P 500,223.47999572753906
+STE,Steris,Health Care,,,S&P 500,248.02000427246094
+SYK,Stryker Corporation,Health Care,,,S&P 500,292.4200134277344
+SMCI,Supermicro,Information Technology,,,S&P 500,26.06999969482422
+SYF,Synchrony Financial,Financials,,,S&P 500,62.08000183105469
+SNPS,Synopsys,Information Technology,,,S&P 500,411.4100036621094
+SYY,Sysco,Consumer Staples,,,S&P 500,78.4000015258789
+TMUS,T-Mobile US,Communication Services,,,S&P 500,168.0800018310547
+TROW,T. Rowe Price,Financials,,,S&P 500,92.5999984741211
+TTWO,Take-Two Interactive,Communication Services,,,S&P 500,205.77999877929688
+TPR,"Tapestry, Inc.",Consumer Discretionary,,,S&P 500,132.41000366210938
+TRGP,Targa Resources,Energy,,,S&P 500,318.67999267578125
+TGT,Target Corporation,Consumer Staples,,,S&P 500,158.41000366210938
+TEL,TE Connectivity,Information Technology,,,S&P 500,216.72000122070312
+TDY,Teledyne Technologies,Information Technology,,,S&P 500,663.5800170898438
+TER,Teradyne,Information Technology,,,S&P 500,217.17999267578125
+TSLA,"Tesla, Inc.",Consumer Discretionary,,,S&P 500,387.5400085449219
+TXN,Texas Instruments,Information Technology,,,S&P 500,287.0799865722656
+TPL,Texas Pacific Land Corporation,Energy,,,S&P 500,280.57000732421875
+TXT,Textron,Industrials,,,S&P 500,81.30999755859375
+TMO,Thermo Fisher Scientific,Health Care,,,S&P 500,724.7899780273438
+TJX,TJX Companies,Consumer Discretionary,,,S&P 500,139.91000366210938
+TKO,TKO Group Holdings,Communication Services,,,S&P 500,224.36000061035156
+TSCO,Tractor Supply,Consumer Discretionary,,,S&P 500,36.150001525878906
+TT,Trane Technologies,Industrials,,,S&P 500,389.7699890136719
+TDG,TransDigm Group,Industrials,,,S&P 500,1293.239990234375
+TRV,Travelers Companies (The),Financials,,,S&P 500,385.44000244140625
+TRMB,Trimble Inc.,Information Technology,,,S&P 500,57.08000183105469
+TFC,Truist Financial,Financials,,,S&P 500,42.040000915527344
+TWLO,Twilio,Information Technology,,,S&P 500,177.0399932861328
+TYL,Tyler Technologies,Information Technology,,,S&P 500,414.5199890136719
+TSN,Tyson Foods,Consumer Staples,,,S&P 500,63.7599983215332
+USB,U.S. Bancorp,Financials,,,S&P 500,52.61000061035156
+UBER,Uber,Industrials,,,S&P 500,58.27000045776367
+UDR,"UDR, Inc.",Real Estate,,,S&P 500,37.65999984741211
+ULTA,Ulta Beauty,Consumer Discretionary,,,S&P 500,590.3599853515625
+UNP,Union Pacific Corporation,Industrials,,,S&P 500,291.17999267578125
+UAL,United Airlines Holdings,Industrials,,,S&P 500,109.94000244140625
+UPS,United Parcel Service,Industrials,,,S&P 500,114.44999694824219
+URI,United Rentals,Industrials,,,S&P 500,1120.0999755859375
+UNH,UnitedHealth Group,Health Care,,,S&P 500,349.5
+UHS,Universal Health Services,Health Care,,,S&P 500,195.22999572753906
+VLO,Valero Energy,Energy,,,S&P 500,375.1400146484375
+VEEV,Veeva Systems,Health Care,,,S&P 500,277.95001220703125
+VTR,Ventas,Real Estate,,,S&P 500,91.25
+VLTO,Veralto,Industrials,,,S&P 500,117.25
+VRSN,Verisign,Information Technology,,,S&P 500,351.45001220703125
+VRSK,Verisk Analytics,Industrials,,,S&P 500,214.3000030517578
+VZ,Verizon,Communication Services,,,S&P 500,51.22999954223633
+VRTX,Vertex Pharmaceuticals,Health Care,,,S&P 500,513.8499755859375
+VRT,Vertiv,Industrials,,,S&P 500,180.5800018310547
+VTRS,Viatris,Health Care,,,S&P 500,19.1200008392334
+VICI,Vici Properties,Real Estate,,,S&P 500,23.549999237060547
+V,Visa Inc.,Financials,,,S&P 500,443.1099853515625
+VST,Vistra Corp.,Utilities,,,S&P 500,142.47999572753906
+VMRK,Vivmark Residential,Real Estate,,,S&P 500,67.0199966430664
+VMC,Vulcan Materials Company,Materials,,,S&P 500,283.6700134277344
+VYLR,Vylor,Consumer Staples,,,S&P 500,65.01000213623047
+WRB,W. R. Berkley Corporation,Financials,,,S&P 500,74.79000091552734
+GWW,W. W. Grainger,Industrials,,,S&P 500,1419.449951171875
+WAB,Wabtec,Industrials,,,S&P 500,287.57000732421875
+WMT,Walmart,Consumer Staples,,,S&P 500,123.30000305175781
+DIS,Walt Disney Company (The),Communication Services,,,S&P 500,134.86000061035156
+WM,Waste Management,Industrials,,,S&P 500,240.8000030517578
+WAT,Waters Corporation,Health Care,,,S&P 500,480.07000732421875
+WEC,WEC Energy Group,Utilities,,,S&P 500,116.58999633789062
+WFC,Wells Fargo,Financials,,,S&P 500,78.4800033569336
+WELL,Welltower,Real Estate,,,S&P 500,261.7200012207031
+WST,West Pharmaceutical Services,Health Care,,,S&P 500,377.1499938964844
+WDC,Western Digital,Information Technology,,,S&P 500,352.82000732421875
+WY,Weyerhaeuser,Real Estate,,,S&P 500,18.780000686645508
+WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,,,S&P 500,173.22000122070312
+WMB,Williams Companies,Energy,,,S&P 500,74.04000091552734
+WTW,Willis Towers Watson,Financials,,,S&P 500,354.1499938964844
+WDAY,"Workday, Inc.",Information Technology,,,S&P 500,168.5500030517578
+WYNN,Wynn Resorts,Consumer Discretionary,,,S&P 500,79.7699966430664
+XEL,Xcel Energy,Utilities,,,S&P 500,78.83999633789062
+XYL,Xylem Inc.,Industrials,,,S&P 500,96.18000030517578
+YUM,Yum! Brands,Consumer Discretionary,,,S&P 500,165.16000366210938
+ZBRA,Zebra Technologies,Information Technology,,,S&P 500,325.7699890136719
+ZBH,Zimmer Biomet,Health Care,,,S&P 500,104.54000091552734
+ZTS,Zoetis,Health Care,,,S&P 500,82.8499984741211
+ESLT.TA,Elbit Systems,Industrials,,,TASE,839.652099609375
+ICL.TA,ICL Group,Basic Materials,,,TASE,4.648989200592041
+NVMI.TA,Nova,Technology,,,TASE,289.0091552734375
+CAMT.TA,Camtek,Technology,,,TASE,80.9804458618164
+NICE.TA,NICE,Technology,,,TASE,86.70877838134766
+TEVA.TA,Teva Pharmaceutical,Health Care,,,TASE,39.615901947021484
+ELAL.TA,El Al Israel Airlines,Industrials,,,TASE,6.240860939025879
+AZRG.TA,Azrieli Group,Real Estate,,,TASE,98.5272216796875
+FIBI.TA,First International Bank,Finance,,,TASE,65.8456039428711
+LUMI.TA,Bank Leumi,Finance,,,TASE,23.157514572143555
+POLI.TA,Bank Hapoalim,Finance,,,TASE,23.27208137512207
+DSCT.TA,Israel Discount Bank,Finance,,,TASE,9.53615665435791
 MZTF.TA,Mizrahi Tefahot Bank,Finance,,,TASE,66.41844177246094
-BEZQ.TA,Bezeq,Telecommunications,,,TASE,2.2362918853759766
-PHOE.TA,Phoenix Holdings,Finance,,,TASE,51.27552032470703
-HARL.TA,Harel Insurance,Finance,,,TASE,54.64133071899414
-MMHD.TA,Menora Mivtachim,Finance,,,TASE,156.73753356933594
-MLSR.TA,Melisron,Real Estate,,,TASE,123.86783599853516
-BIG.TA,Big Shopping Centers,Real Estate,,,TASE,242.27760314941406
-AMOT.TA,Amot Investments,Real Estate,,,TASE,5.764326572418213
-NVPT.TA,Navitas Petroleum,Energy,,,TASE,35.84131622314453
-NWMD.TA,NewMed Energy,Energy,,,TASE,5.157874584197998
-SPEN.TA,Shapir Engineering,Industrials,,,TASE,12.107815742492676
-ILCO.TA,Israel Corporation,Basic Materials,,,TASE,24.734148025512695
-ORA.TA,Ormat Technologies,Utilities,,,TASE,87.02587127685547
-STRS.TA,Strauss Group,Consumer Staples,,,TASE,34.446475982666016
-SAE.TA,Shufersal,Consumer Staples,,,TASE,8.511554718017578
+BEZQ.TA,Bezeq,Telecommunications,,,TASE,2.20419979095459
+PHOE.TA,Phoenix Holdings,Finance,,,TASE,51.253448486328125
+HARL.TA,Harel Insurance,Finance,,,TASE,54.17790985107422
+MMHD.TA,Menora Mivtachim,Finance,,,TASE,155.87078857421875
+MLSR.TA,Melisron,Real Estate,,,TASE,121.47067260742188
+BIG.TA,Big Shopping Centers,Real Estate,,,TASE,240.16763305664062
+AMOT.TA,Amot Investments,Real Estate,,,TASE,5.622804641723633
+NVPT.TA,Navitas Petroleum,Energy,,,TASE,35.123687744140625
+NWMD.TA,NewMed Energy,Energy,,,TASE,5.1404194831848145
+SPEN.TA,Shapir Engineering,Industrials,,,TASE,11.94205379486084
+ILCO.TA,Israel Corporation,Basic Materials,,,TASE,24.484073638916016
+ORA.TA,Ormat Technologies,Utilities,,,TASE,84.99028015136719
+STRS.TA,Strauss Group,Consumer Staples,,,TASE,34.0684700012207
+SAE.TA,Shufersal,Consumer Staples,,,TASE,8.517117500305176
